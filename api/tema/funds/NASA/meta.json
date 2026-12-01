@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:01:11Z",
+  "generatedAt": "2026-12-01T04:58:13Z",
   "ticker": "NASA",
   "name": "NASA Space Innovators ETF",
   "category": "Equity",
@@ -64,19 +64,19 @@
   "returns": {
     "derivedFrom": "Yahoo Finance adjusted-close total-return proxy; not official NAV total returns",
     "returnsBasis": "derived from Yahoo Finance adjusted close at the last completed month-end (total-return proxy estimate, not official Tema NAV total returns)",
-    "performanceAsOf": "2026-10-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Oct 30 2026",
-      "mo1": -14.77,
-      "qtd": -14.77,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -2.94,
+      "qtd": -17.28,
       "ytd": null,
       "yr1": null,
       "yr3": null,
       "yr5": null,
       "yr10": null,
       "sinceInception": null,
-      "mo1Text": "-14.77%",
-      "qtdText": "-14.77%",
+      "mo1Text": "-2.94%",
+      "qtdText": "-17.28%",
       "ytdText": "—",
       "yr1Text": "—",
       "yr3Text": "—",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 168,
-    "asOfDate": "2026-11-27",
+    "totalRows": 169,
+    "asOfDate": "2026-11-30",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

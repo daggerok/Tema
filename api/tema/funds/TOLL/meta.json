@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:01:14Z",
+  "generatedAt": "2026-12-01T04:58:16Z",
   "ticker": "TOLL",
   "name": "TOLL Durable Quality ETF",
   "category": "Equity",
@@ -51,8 +51,8 @@
     "source": "Tema official fund page"
   },
   "yields": {
-    "dividendYield": 0.29,
-    "dividendYieldText": "0.29%",
+    "dividendYield": 0.28,
+    "dividendYieldText": "0.28%",
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Trailing 12-month Yahoo Finance chart distributions divided by latest market price",
     "distributionRate": null,
@@ -64,25 +64,25 @@
   "returns": {
     "derivedFrom": "Yahoo Finance adjusted-close total-return proxy; not official NAV total returns",
     "returnsBasis": "derived from Yahoo Finance adjusted close at the last completed month-end (total-return proxy estimate, not official Tema NAV total returns)",
-    "performanceAsOf": "2026-10-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Oct 30 2026",
-      "mo1": -2.17,
-      "qtd": -2.17,
-      "ytd": 13.45,
-      "yr1": 16.27,
-      "yr3": 19.56,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.6,
+      "qtd": -2.76,
+      "ytd": 12.77,
+      "yr1": 13.46,
+      "yr3": 14.48,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 15.4,
-      "mo1Text": "-2.17%",
-      "qtdText": "-2.17%",
-      "ytdText": "13.45%",
-      "yr1Text": "16.27%",
-      "yr3Text": "19.56%",
+      "sinceInception": 14.81,
+      "mo1Text": "-0.60%",
+      "qtdText": "-2.76%",
+      "ytdText": "12.77%",
+      "yr1Text": "13.46%",
+      "yr3Text": "14.48%",
       "yr5Text": "—",
       "yr10Text": "—",
-      "sinceInceptionText": "15.40%"
+      "sinceInceptionText": "14.81%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -141,8 +141,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 891,
-    "asOfDate": "2026-11-27",
+    "totalRows": 892,
+    "asOfDate": "2026-11-30",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

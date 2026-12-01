@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:01:06Z",
+  "generatedAt": "2026-12-01T04:58:08Z",
   "ticker": "DSPY",
   "name": "DSPY S&P 500 Historical Weight ETF Strategy",
   "category": "Equity",
@@ -51,8 +51,8 @@
     "source": "Tema official fund page"
   },
   "yields": {
-    "dividendYield": 0.97,
-    "dividendYieldText": "0.97%",
+    "dividendYield": 0.96,
+    "dividendYieldText": "0.96%",
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Trailing 12-month Yahoo Finance chart distributions divided by latest market price",
     "distributionRate": null,
@@ -64,25 +64,25 @@
   "returns": {
     "derivedFrom": "Yahoo Finance adjusted-close total-return proxy; not official NAV total returns",
     "returnsBasis": "derived from Yahoo Finance adjusted close at the last completed month-end (total-return proxy estimate, not official Tema NAV total returns)",
-    "performanceAsOf": "2026-10-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Oct 30 2026",
-      "mo1": 0.35,
-      "qtd": 0.35,
-      "ytd": 14.05,
-      "yr1": 15.42,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -2.29,
+      "qtd": -1.95,
+      "ytd": 11.44,
+      "yr1": 11.91,
       "yr3": null,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 20.41,
-      "mo1Text": "0.35%",
-      "qtdText": "0.35%",
-      "ytdText": "14.05%",
-      "yr1Text": "15.42%",
+      "sinceInception": 17.62,
+      "mo1Text": "-2.29%",
+      "qtdText": "-1.95%",
+      "ytdText": "11.44%",
+      "yr1Text": "11.91%",
       "yr3Text": "—",
       "yr5Text": "—",
       "yr10Text": "—",
-      "sinceInceptionText": "20.41%"
+      "sinceInceptionText": "17.62%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -155,8 +155,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 417,
-    "asOfDate": "2026-11-27",
+    "totalRows": 418,
+    "asOfDate": "2026-11-30",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

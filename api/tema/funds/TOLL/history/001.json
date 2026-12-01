@@ -2,7 +2,7 @@
   "ticker": "TOLL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 891,
+  "totalRows": 892,
   "headers": [
     "Date",
     "NAV",
@@ -5354,6 +5354,12 @@
       "Date": "Nov 27 2026",
       "NAV": "",
       "Market Price": "39.125",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Nov 30 2026",
+      "NAV": "",
+      "Market Price": "39.719002",
       "Premium/Discount": ""
     }
   ]

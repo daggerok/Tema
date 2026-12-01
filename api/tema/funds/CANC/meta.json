@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:01:03Z",
+  "generatedAt": "2026-12-01T04:58:05Z",
   "ticker": "CANC",
   "name": "CANC Oncology ETF",
   "category": "Equity",
@@ -64,25 +64,25 @@
   "returns": {
     "derivedFrom": "Yahoo Finance adjusted-close total-return proxy; not official NAV total returns",
     "returnsBasis": "derived from Yahoo Finance adjusted close at the last completed month-end (total-return proxy estimate, not official Tema NAV total returns)",
-    "performanceAsOf": "2026-10-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Oct 30 2026",
-      "mo1": 0.67,
-      "qtd": 0.67,
-      "ytd": 21.8,
-      "yr1": 37.65,
-      "yr3": 26.78,
+      "asOfDate": "Nov 30 2026",
+      "mo1": 0.19,
+      "qtd": 0.86,
+      "ytd": 22.03,
+      "yr1": 18.61,
+      "yr3": 22.18,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 116.89,
-      "mo1Text": "0.67%",
-      "qtdText": "0.67%",
-      "ytdText": "21.80%",
-      "yr1Text": "37.65%",
-      "yr3Text": "26.78%",
+      "sinceInception": 112.73,
+      "mo1Text": "0.19%",
+      "qtdText": "0.86%",
+      "ytdText": "22.03%",
+      "yr1Text": "18.61%",
+      "yr3Text": "22.18%",
       "yr5Text": "—",
       "yr10Text": "—",
-      "sinceInceptionText": "116.89%"
+      "sinceInceptionText": "112.73%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -141,8 +141,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 827,
-    "asOfDate": "2026-11-27",
+    "totalRows": 828,
+    "asOfDate": "2026-11-30",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

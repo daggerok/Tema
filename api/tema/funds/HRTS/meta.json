@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:01:08Z",
+  "generatedAt": "2026-12-01T04:58:10Z",
   "ticker": "HRTS",
   "name": "HRTS Heart & Health ETF",
   "category": "Equity",
@@ -64,25 +64,25 @@
   "returns": {
     "derivedFrom": "Yahoo Finance adjusted-close total-return proxy; not official NAV total returns",
     "returnsBasis": "derived from Yahoo Finance adjusted close at the last completed month-end (total-return proxy estimate, not official Tema NAV total returns)",
-    "performanceAsOf": "2026-10-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Oct 30 2026",
-      "mo1": 7.04,
-      "qtd": 7.04,
-      "ytd": 10.16,
-      "yr1": 21.23,
-      "yr3": null,
+      "asOfDate": "Nov 30 2026",
+      "mo1": 0.92,
+      "qtd": 8.03,
+      "ytd": 11.17,
+      "yr1": 10.84,
+      "yr3": 14.63,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 14.84,
-      "mo1Text": "7.04%",
-      "qtdText": "7.04%",
-      "ytdText": "10.16%",
-      "yr1Text": "21.23%",
-      "yr3Text": "—",
+      "sinceInception": 14.74,
+      "mo1Text": "0.92%",
+      "qtdText": "8.03%",
+      "ytdText": "11.17%",
+      "yr1Text": "10.84%",
+      "yr3Text": "14.63%",
       "yr5Text": "—",
       "yr10Text": "—",
-      "sinceInceptionText": "14.84%"
+      "sinceInceptionText": "14.74%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -137,8 +137,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 757,
-    "asOfDate": "2026-11-27",
+    "totalRows": 758,
+    "asOfDate": "2026-11-30",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

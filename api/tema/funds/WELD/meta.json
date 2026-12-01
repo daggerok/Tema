@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:01:16Z",
+  "generatedAt": "2026-12-01T04:58:18Z",
   "ticker": "WELD",
   "name": "WELD U.S. Manufacturing & Reshoring ETF",
   "category": "Equity",
@@ -64,25 +64,25 @@
   "returns": {
     "derivedFrom": "Yahoo Finance adjusted-close total-return proxy; not official NAV total returns",
     "returnsBasis": "derived from Yahoo Finance adjusted close at the last completed month-end (total-return proxy estimate, not official Tema NAV total returns)",
-    "performanceAsOf": "2026-10-30",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Oct 30 2026",
-      "mo1": -6.23,
-      "qtd": -6.23,
-      "ytd": 12.61,
-      "yr1": 13.62,
-      "yr3": 24.22,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -2.3,
+      "qtd": -8.39,
+      "ytd": 10.01,
+      "yr1": 10.73,
+      "yr3": 19.05,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 22.44,
-      "mo1Text": "-6.23%",
-      "qtdText": "-6.23%",
-      "ytdText": "12.61%",
-      "yr1Text": "13.62%",
-      "yr3Text": "24.22%",
+      "sinceInception": 21.06,
+      "mo1Text": "-2.30%",
+      "qtdText": "-8.39%",
+      "ytdText": "10.01%",
+      "yr1Text": "10.73%",
+      "yr3Text": "19.05%",
       "yr5Text": "—",
       "yr10Text": "—",
-      "sinceInceptionText": "22.44%"
+      "sinceInceptionText": "21.06%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -132,7 +132,7 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 22,
+    "totalRows": 21,
     "asOfDate": "2026-11-27",
     "source": "Tema official daily holdings CSV (2026-11-27)"
   },
@@ -141,8 +141,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 891,
-    "asOfDate": "2026-11-27",
+    "totalRows": 892,
+    "asOfDate": "2026-11-30",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
