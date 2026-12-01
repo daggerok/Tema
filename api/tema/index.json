@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T04:58:18Z",
-  "catalogReadAt": "2026-12-01T04:58:18Z",
+  "generatedAt": "2026-12-01T06:31:50Z",
+  "catalogReadAt": "2026-12-01T06:31:50Z",
   "source": {
     "catalog": "https://temaetfs.com/funds",
     "holdings": "Tema ETFs official fund pages and daily HubSpot CSVs",
@@ -679,7 +679,7 @@
         "week52Low": 55.658,
         "week52High": 68.42,
         "range52w": 69.56,
-        "range52wClose": 64.5348,
+        "range52wClose": 64.535,
         "range52wAsOf": "2026-11-30",
         "range52wSince": null,
         "range52wBasis": "Market Price",
