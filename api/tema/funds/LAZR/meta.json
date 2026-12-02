@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:38:36Z",
+  "generatedAt": "2026-12-02T22:45:47Z",
   "ticker": "LAZR",
   "name": "LAZR Photonics & Optical ETF",
   "category": "Equity",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 108,
-    "asOfDate": "2026-12-01",
+    "totalRows": 109,
+    "asOfDate": "2026-12-02",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

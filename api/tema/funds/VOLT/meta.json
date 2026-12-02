@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:38:41Z",
+  "generatedAt": "2026-12-02T22:45:52Z",
   "ticker": "VOLT",
   "name": "VOLT Electrification ETF",
   "category": "Equity",
@@ -137,8 +137,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 498,
-    "asOfDate": "2026-12-01",
+    "totalRows": 499,
+    "asOfDate": "2026-12-02",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

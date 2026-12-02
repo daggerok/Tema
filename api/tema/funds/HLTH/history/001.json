@@ -2,7 +2,7 @@
   "ticker": "HLTH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 94,
+  "totalRows": 95,
   "headers": [
     "Date",
     "NAV",
@@ -572,6 +572,12 @@
       "Date": "Dec 01 2026",
       "NAV": "",
       "Market Price": "27.709999",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 02 2026",
+      "NAV": "",
+      "Market Price": "28.429199",
       "Premium/Discount": ""
     }
   ]

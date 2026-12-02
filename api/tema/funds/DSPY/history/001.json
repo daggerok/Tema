@@ -2,7 +2,7 @@
   "ticker": "DSPY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 419,
+  "totalRows": 420,
   "headers": [
     "Date",
     "NAV",
@@ -2522,6 +2522,12 @@
       "Date": "Dec 01 2026",
       "NAV": "",
       "Market Price": "64.936996",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 02 2026",
+      "NAV": "",
+      "Market Price": "65.118401",
       "Premium/Discount": ""
     }
   ]
