@@ -433,9 +433,11 @@ function parseHistoryRange(raw: string | undefined): string {
 
 /** The output directory is fixed (never a control); only tests may point it elsewhere through the second argument. */
 export const DEFAULT_OUTPUT_DIR = 'api/tema';
+/** The repo root, found from the script itself: a relative output dir is resolved from here, never from the current folder. */
+const REPO_ROOT = resolve(__dirname, '..');
 
 export function readUpdaterConfig(env: Record<string, string | undefined> = process.env, outputPath: string = DEFAULT_OUTPUT_DIR): UpdaterConfig {
-  const outputDir = resolve(outputPath);
+  const outputDir = resolve(REPO_ROOT, outputPath);
   return {
     maxFetches: parsePositiveInt(envValue(env, 'MAX_FETCHES', ['TEMA_LIMIT']), 0, true),
     requestSleepSeconds: parseDecimal(envValue(env, 'REQUEST_SLEEP'), 1),
