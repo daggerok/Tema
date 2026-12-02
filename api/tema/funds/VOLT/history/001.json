@@ -2,7 +2,7 @@
   "ticker": "VOLT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 498,
+  "totalRows": 497,
   "headers": [
     "Date",
     "NAV",
@@ -2990,12 +2990,6 @@
       "Date": "Nov 30 2026",
       "NAV": "",
       "Market Price": "33.200001",
-      "Premium/Discount": ""
-    },
-    {
-      "Date": "Dec 01 2026",
-      "NAV": "",
-      "Market Price": "34.290001",
       "Premium/Discount": ""
     }
   ]
