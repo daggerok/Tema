@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:49:30Z",
+  "generatedAt": "2026-12-02T12:38:40Z",
   "ticker": "TOLL",
   "name": "TOLL Durable Quality ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/toll",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/TOLL-holdings-11302026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/TOLL-holdings-12012026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/TOLL",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-11-30)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-01)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.55
   },
   "nav": {
-    "display": "$39.45",
-    "value": 39.45,
-    "asOfDate": "Nov 30 2026"
+    "display": "$40.13",
+    "value": 40.13,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$39.72",
-    "value": 39.72,
-    "asOfDate": "Nov 30 2026"
+    "display": "$40.36",
+    "value": 40.36,
+    "asOfDate": "Dec 01 2026"
   },
   "premiumDiscount": {
-    "display": "0.67%",
-    "value": 0.67
+    "display": "0.59%",
+    "value": 0.59
   },
   "aum": {
-    "display": "$79,302,100",
-    "value": 79302100,
-    "asOfDate": "Nov 30 2026",
+    "display": "$80,651,678",
+    "value": 80651678,
+    "asOfDate": "Dec 01 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -133,16 +133,16 @@
     ],
     "pageSize": 250,
     "totalRows": 38,
-    "asOfDate": "2026-11-30",
-    "source": "Tema official daily holdings CSV (2026-11-30)"
+    "asOfDate": "2026-12-01",
+    "source": "Tema official daily holdings CSV (2026-12-01)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 892,
-    "asOfDate": "2026-11-30",
+    "totalRows": 893,
+    "asOfDate": "2026-12-01",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
