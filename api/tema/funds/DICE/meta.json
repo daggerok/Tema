@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:45:41Z",
+  "generatedAt": "2026-12-03T16:49:24Z",
   "ticker": "DICE",
   "name": "DICE Trading & Prediction Markets ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/dice",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/DICE-holdings-12012026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/DICE-holdings-12022026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/DICE",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-01)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-02)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$20.06",
-    "value": 20.06,
-    "asOfDate": "Dec 01 2026"
+    "display": "$20.10",
+    "value": 20.1,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$20.07",
-    "value": 20.07,
-    "asOfDate": "Dec 01 2026"
+    "display": "$20.12",
+    "value": 20.12,
+    "asOfDate": "Dec 02 2026"
   },
   "premiumDiscount": {
-    "display": "0.02%",
-    "value": 0.02
+    "display": "0.10%",
+    "value": 0.1
   },
   "aum": {
     "display": "—",
     "value": null,
-    "asOfDate": "Dec 01 2026",
+    "asOfDate": "Dec 02 2026",
     "source": null
   },
   "yields": {
@@ -120,16 +120,16 @@
     ],
     "pageSize": 250,
     "totalRows": 39,
-    "asOfDate": "2026-12-01",
-    "source": "Tema official daily holdings CSV (2026-12-01)"
+    "asOfDate": "2026-12-02",
+    "source": "Tema official daily holdings CSV (2026-12-02)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 60,
-    "asOfDate": "2026-12-02",
+    "totalRows": 61,
+    "asOfDate": "2026-12-03",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

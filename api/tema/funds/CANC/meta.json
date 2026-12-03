@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:45:40Z",
+  "generatedAt": "2026-12-03T16:49:22Z",
   "ticker": "CANC",
   "name": "CANC Oncology ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/canc",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/CANC-holdings-12012026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/CANC-holdings-12022026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/CANC",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-01)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-02)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": null
   },
   "nav": {
-    "display": "$42.46",
-    "value": 42.46,
-    "asOfDate": "Dec 01 2026"
+    "display": "$43.79",
+    "value": 43.79,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$42.45",
-    "value": 42.45,
-    "asOfDate": "Dec 01 2026"
+    "display": "$43.76",
+    "value": 43.76,
+    "asOfDate": "Dec 02 2026"
   },
   "premiumDiscount": {
-    "display": "-0.02%",
-    "value": -0.02
+    "display": "-0.07%",
+    "value": -0.07
   },
   "aum": {
-    "display": "$219,096,443",
-    "value": 219096443,
-    "asOfDate": "Dec 01 2026",
+    "display": "$225,096,834",
+    "value": 225096834,
+    "asOfDate": "Dec 02 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -132,17 +132,17 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 55,
-    "asOfDate": "2026-12-01",
-    "source": "Tema official daily holdings CSV (2026-12-01)"
+    "totalRows": 54,
+    "asOfDate": "2026-12-02",
+    "source": "Tema official daily holdings CSV (2026-12-02)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 830,
-    "asOfDate": "2026-12-02",
+    "totalRows": 831,
+    "asOfDate": "2026-12-03",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
