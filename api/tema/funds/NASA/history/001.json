@@ -2,7 +2,7 @@
   "ticker": "NASA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 172,
+  "totalRows": 171,
   "headers": [
     "Date",
     "NAV",
@@ -1034,12 +1034,6 @@
       "Date": "Dec 02 2026",
       "NAV": "",
       "Market Price": "20.469999",
-      "Premium/Discount": ""
-    },
-    {
-      "Date": "Dec 03 2026",
-      "NAV": "",
-      "Market Price": "21.049999",
       "Premium/Discount": ""
     }
   ]

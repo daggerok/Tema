@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:49:31Z",
+  "generatedAt": "2026-12-04T02:00:19Z",
   "ticker": "NASA",
   "name": "NASA Space Innovators ETF",
   "category": "Equity",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 172,
-    "asOfDate": "2026-12-03",
+    "totalRows": 171,
+    "asOfDate": "2026-12-02",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

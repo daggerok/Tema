@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:49:35Z",
+  "generatedAt": "2026-12-04T02:00:23Z",
   "ticker": "VOLT",
   "name": "VOLT Electrification ETF",
   "category": "Equity",
@@ -51,8 +51,8 @@
     "source": "Tema official fund page"
   },
   "yields": {
-    "dividendYield": 0.37,
-    "dividendYieldText": "0.37%",
+    "dividendYield": 0.38,
+    "dividendYieldText": "0.38%",
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Trailing 12-month Yahoo Finance chart distributions divided by latest market price",
     "distributionRate": null,
@@ -137,8 +137,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 500,
-    "asOfDate": "2026-12-03",
+    "totalRows": 499,
+    "asOfDate": "2026-12-02",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

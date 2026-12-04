@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:49:25Z",
+  "generatedAt": "2026-12-04T02:00:13Z",
   "ticker": "DISK",
   "name": "DISK Memory ETF",
   "category": "Equity",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 110,
-    "asOfDate": "2026-12-03",
+    "totalRows": 109,
+    "asOfDate": "2026-12-02",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
