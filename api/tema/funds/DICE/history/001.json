@@ -2,7 +2,7 @@
   "ticker": "DICE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 60,
+  "totalRows": 61,
   "headers": [
     "Date",
     "NAV",
@@ -368,6 +368,12 @@
       "Date": "Dec 02 2026",
       "NAV": "",
       "Market Price": "20.120001",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 03 2026",
+      "NAV": "",
+      "Market Price": "19.700001",
       "Premium/Discount": ""
     }
   ]

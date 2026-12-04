@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:00:19Z",
+  "generatedAt": "2026-12-04T22:09:07Z",
   "ticker": "NASA",
   "name": "NASA Space Innovators ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/nasa",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/NASA-holdings-12022026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/NASA-holdings-12032026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/NASA",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-02)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-03)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$20.50",
-    "value": 20.5,
-    "asOfDate": "Dec 02 2026"
+    "display": "$20.90",
+    "value": 20.9,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$20.47",
-    "value": 20.47,
-    "asOfDate": "Dec 02 2026"
+    "display": "$20.88",
+    "value": 20.88,
+    "asOfDate": "Dec 03 2026"
   },
   "premiumDiscount": {
-    "display": "-0.16%",
-    "value": -0.16
+    "display": "-0.09%",
+    "value": -0.09
   },
   "aum": {
-    "display": "$888,181,424",
-    "value": 888181424,
-    "asOfDate": "Dec 02 2026",
+    "display": "$904,039,977",
+    "value": 904039977,
+    "asOfDate": "Dec 03 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -120,16 +120,16 @@
     ],
     "pageSize": 250,
     "totalRows": 37,
-    "asOfDate": "2026-12-02",
-    "source": "Tema official daily holdings CSV (2026-12-02)"
+    "asOfDate": "2026-12-03",
+    "source": "Tema official daily holdings CSV (2026-12-03)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 171,
-    "asOfDate": "2026-12-02",
+    "totalRows": 173,
+    "asOfDate": "2026-12-04",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:00:23Z",
+  "generatedAt": "2026-12-04T22:09:11Z",
   "ticker": "VOLT",
   "name": "VOLT Electrification ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/volt",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/VOLT-holdings-12022026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/VOLT-holdings-12032026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/VOLT",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-02)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-03)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,28 +31,28 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$34.70",
-    "value": 34.7,
-    "asOfDate": "Dec 02 2026"
+    "display": "$35.05",
+    "value": 35.05,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$34.69",
-    "value": 34.69,
-    "asOfDate": "Dec 02 2026"
+    "display": "$35.03",
+    "value": 35.03,
+    "asOfDate": "Dec 03 2026"
   },
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.04
+    "display": "-0.05%",
+    "value": -0.05
   },
   "aum": {
-    "display": "$664,593,239",
-    "value": 664593239,
-    "asOfDate": "Dec 02 2026",
+    "display": "$671,183,344",
+    "value": 671183344,
+    "asOfDate": "Dec 03 2026",
     "source": "Tema official fund page"
   },
   "yields": {
-    "dividendYield": 0.38,
-    "dividendYieldText": "0.38%",
+    "dividendYield": 0.39,
+    "dividendYieldText": "0.39%",
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Trailing 12-month Yahoo Finance chart distributions divided by latest market price",
     "distributionRate": null,
@@ -129,16 +129,16 @@
     ],
     "pageSize": 250,
     "totalRows": 27,
-    "asOfDate": "2026-12-02",
-    "source": "Tema official daily holdings CSV (2026-12-02)"
+    "asOfDate": "2026-12-03",
+    "source": "Tema official daily holdings CSV (2026-12-03)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 499,
-    "asOfDate": "2026-12-02",
+    "totalRows": 501,
+    "asOfDate": "2026-12-04",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
