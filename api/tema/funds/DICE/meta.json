@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:09:00Z",
+  "generatedAt": "2026-12-05T09:07:18Z",
   "ticker": "DICE",
   "name": "DICE Trading & Prediction Markets ETF",
   "category": "Equity",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 61,
-    "asOfDate": "2026-12-03",
+    "totalRows": 62,
+    "asOfDate": "2026-12-04",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
