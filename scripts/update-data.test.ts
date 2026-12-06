@@ -611,6 +611,10 @@ describe('pipeline', () => {
       expect([dividendRow.perf1y, dividendRow.perfSi, dividendRow.vsSpy1y, dividendRow.beta1ySpy, dividendRow.benchmarkAsOf]).toEqual([null, 14.95, null, 1, '2026-09-25']);
       const volt = (await readIndex(directory)).funds[0].metrics;
       expect([volt.athBasis, volt.athPrice, volt.high60d, volt.volatility1y]).toEqual(['daily closes since 2025-11-30', 22.99, 22.99, expect.any(Number)]);
+      // 2026-09-25 is the last bar: 1W to 6M are covered, 1Y and longer are null; the highest close of every covered window is the last one
+      const ranges = JSON.parse(await readFile(join(directory, 'ranges.json'), 'utf8'));
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 1 }, ['VOLT']]);
+      expect(ranges.ranges.VOLT).toEqual({ asOf: '2026-09-25', close: 22.99, since: '2025-11-30', low: [22.92, 22.68, 22.07, 21.15, null, null, null, null, null], high: [22.99, 22.99, 22.99, 22.99, null, null, null, null, null] });
       const meta = await readMeta(directory, 'VOLT');
       expect(meta.holdings.pages).toEqual(['holdings/001.json']);
       expect(meta.source.holdingsDownload).toBe(csvUrlFor('VOLT'));
