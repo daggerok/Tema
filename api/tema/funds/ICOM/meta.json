@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:07:23Z",
+  "generatedAt": "2026-12-06T03:51:58Z",
   "ticker": "ICOM",
   "name": "Tema Commodity Income ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/icom",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/ICOM-holdings-12032026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/ICOM-holdings-12042026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/ICOM",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-03)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-04)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$22.73",
-    "value": 22.73,
-    "asOfDate": "Dec 03 2026"
+    "display": "$22.65",
+    "value": 22.65,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$22.80",
-    "value": 22.8,
-    "asOfDate": "Dec 03 2026"
+    "display": "$22.74",
+    "value": 22.74,
+    "asOfDate": "Dec 04 2026"
   },
   "premiumDiscount": {
-    "display": "0.30%",
-    "value": 0.3
+    "display": "0.42%",
+    "value": 0.42
   },
   "aum": {
-    "display": "$681,971",
-    "value": 681971,
-    "asOfDate": "Dec 03 2026",
+    "display": "$679,358",
+    "value": 679358,
+    "asOfDate": "Dec 04 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -120,8 +120,8 @@
     ],
     "pageSize": 250,
     "totalRows": 34,
-    "asOfDate": "2026-12-03",
-    "source": "Tema official daily holdings CSV (2026-12-03)"
+    "asOfDate": "2026-12-04",
+    "source": "Tema official daily holdings CSV (2026-12-04)"
   },
   "history": {
     "pages": [
