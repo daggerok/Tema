@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:52:02Z",
+  "generatedAt": "2026-12-07T20:16:25Z",
   "ticker": "THRU",
   "name": "Tema Commodity Infrastructure ETF",
   "category": "Equity",
@@ -85,8 +85,8 @@
       "sinceInceptionText": "—"
     },
     "quarterEnd": {
-      "asOfDate": "Dec 04 2026",
-      "mo1": -0.2,
+      "asOfDate": "Dec 07 2026",
+      "mo1": 3.69,
       "qtd": null,
       "ytd": null,
       "yr1": null,
@@ -94,7 +94,7 @@
       "yr5": null,
       "yr10": null,
       "sinceInception": null,
-      "mo1Text": "-0.20%",
+      "mo1Text": "3.69%",
       "qtdText": "—",
       "ytdText": "—",
       "yr1Text": "—",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 31,
-    "asOfDate": "2026-12-04",
+    "totalRows": 32,
+    "asOfDate": "2026-12-07",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

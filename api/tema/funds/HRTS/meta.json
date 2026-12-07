@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:51:57Z",
+  "generatedAt": "2026-12-07T20:16:20Z",
   "ticker": "HRTS",
   "name": "HRTS Heart & Health ETF",
   "category": "Equity",
@@ -51,8 +51,8 @@
     "source": "Tema official fund page"
   },
   "yields": {
-    "dividendYield": 1.19,
-    "dividendYieldText": "1.19%",
+    "dividendYield": 1.2,
+    "dividendYieldText": "1.20%",
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Trailing 12-month Yahoo Finance chart distributions divided by latest market price",
     "distributionRate": null,
@@ -137,8 +137,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 762,
-    "asOfDate": "2026-12-04",
+    "totalRows": 763,
+    "asOfDate": "2026-12-07",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

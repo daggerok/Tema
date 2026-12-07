@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:52:05Z",
+  "generatedAt": "2026-12-07T20:16:28Z",
   "ticker": "WELD",
   "name": "WELD U.S. Manufacturing & Reshoring ETF",
   "category": "Equity",
@@ -51,8 +51,8 @@
     "source": "Tema official fund page"
   },
   "yields": {
-    "dividendYield": 0.26,
-    "dividendYieldText": "0.26%",
+    "dividendYield": 0.27,
+    "dividendYieldText": "0.27%",
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Trailing 12-month Yahoo Finance chart distributions divided by latest market price",
     "distributionRate": null,
@@ -141,8 +141,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 896,
-    "asOfDate": "2026-12-04",
+    "totalRows": 897,
+    "asOfDate": "2026-12-07",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

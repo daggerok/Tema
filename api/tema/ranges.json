@@ -1,0 +1,25 @@
+{
+"schemaVersion": 1,
+"generatedAt": "2026-12-07T20:16:36Z",
+"basis": "Close",
+"source": "Yahoo Finance public chart API (split-adjusted daily close)",
+"windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
+"counts": {"symbols":15},
+"ranges": {
+"ARMY": {"asOf":"2026-12-07","close":22.7002,"since":"2025-09-25","low":[21.936,20.254,20.254,20.254,20.254,null,null,null,null],"high":[23.05,23.446,24.192,27.845,28.739,null,null,null,null]},
+"CANC": {"asOf":"2026-12-07","close":43.17,"since":"2023-08-14","low":[42.37,37.517,37.517,36.116,34.03,20.98,20.98,null,null],"high":[43.99,43.99,43.99,45.236,45.236,45.236,45.236,null,null]},
+"DICE": {"asOf":"2026-12-07","close":19.55,"since":"2026-09-09","low":[19.41,19.07,null,null,null,null,null,null,null],"high":[20.12,21.88,null,null,null,null,null,null,null]},
+"DISK": {"asOf":"2026-12-07","close":22.34,"since":"2026-06-30","low":[22.34,18.46,18.46,null,null,null,null,null,null],"high":[25.03,26.2,41.48,null,null,null,null,null,null]},
+"DSPY": {"asOf":"2026-12-07","close":63.83,"since":"2025-04-02","low":[63.83,60.905,60.905,60.905,55.658,null,null,null,null],"high":[65.283,66.63,67.22,68.42,68.42,null,null,null,null]},
+"HLTH": {"asOf":"2026-12-07","close":27.55,"since":"2026-07-21","low":[27.48,23.69,23.69,null,null,null,null,null,null],"high":[28.43,28.43,30.57,null,null,null,null,null,null]},
+"HRTS": {"asOf":"2026-12-07","close":39.38,"since":"2023-11-21","low":[38.782,36.799,35.674,33.898,32.594,26.25,26.25,null,null],"high":[39.732,39.732,39.842,39.842,39.842,39.842,39.842,null,null]},
+"ICOM": {"asOf":"2026-12-07","close":22.74,"since":"2026-10-22","low":[22.4,21.14,null,null,null,null,null,null,null],"high":[22.88,24.04,null,null,null,null,null,null,null]},
+"LAZR": {"asOf":"2026-12-07","close":27.5601,"since":"2026-06-30","low":[27.5601,22.68,22.68,null,null,null,null,null,null],"high":[31.05,31.73,48.63,null,null,null,null,null,null]},
+"NASA": {"asOf":"2026-12-07","close":19.17,"since":"2026-03-31","low":[19.17,17.05,17.05,17.05,null,null,null,null,null],"high":[20.88,21.87,25.96,35.24,null,null,null,null,null]},
+"PSOX": {"asOf":"2026-12-07","close":30.72,"since":"2026-08-17","low":[30.72,25.11,25.11,null,null,null,null,null,null],"high":[34.53,35.43,51.12,null,null,null,null,null,null]},
+"THRU": {"asOf":"2026-12-07","close":24.72,"since":"2026-10-22","low":[24.12,23.03,null,null,null,null,null,null,null],"high":[24.83,24.87,null,null,null,null,null,null,null]},
+"TOLL": {"asOf":"2026-12-07","close":39.47,"since":"2023-05-11","low":[39.47,37.091,37.091,37.091,33.01,28.54,27.33,null,null],"high":[40.778,40.995,41.812,41.812,41.812,41.812,41.812,null,null]},
+"VOLT": {"asOf":"2026-12-07","close":32.96,"since":"2024-12-05","low":[32.96,30.94,30.94,30.94,28.32,19.61,null,null,null],"high":[35.03,35.03,37.4,42.05,42.05,42.05,null,null,null]},
+"WELD": {"asOf":"2026-12-07","close":48.55,"since":"2023-05-11","low":[48.55,44.4,44.4,44.4,43.853,30.2,29.415,null,null],"high":[50.93,50.93,56.019,62.87,62.87,62.87,62.87,null,null]}
+}
+}
