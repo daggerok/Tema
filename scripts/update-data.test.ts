@@ -615,6 +615,10 @@ describe('pipeline', () => {
       const ranges = JSON.parse(await readFile(join(directory, 'ranges.json'), 'utf8'));
       expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 1 }, ['VOLT']]);
       expect(ranges.ranges.VOLT).toEqual({ asOf: '2026-09-25', close: 22.99, since: '2025-11-30', low: [22.92, 22.68, 22.07, 21.15, null, null, null, null, null], high: [22.99, 22.99, 22.99, 22.99, null, null, null, null, null] });
+      const candles = JSON.parse(await readFile(join(directory, 'candles.json'), 'utf8'));
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 1 }, ['VOLT']]);
+      // the 300 mocked daily bars end on Friday 2026-09-25 and rise 0.01 a day from 20 on 2025-11-30: D is the last three bars, W starts on Mondays, M, Q, Y on first days, the year before 2025 has no bars, ath = the highest close before August and before September
+      expect(candles.candles.VOLT).toEqual({ asOf: '2026-09-25', close: 22.99, since: '2025-11-30', D: [['2026-09-23', 22.97, 22.97, 22.97], ['2026-09-24', 22.98, 22.98, 22.98], ['2026-09-25', 22.99, 22.99, 22.99]], W: [['2026-09-07', 22.81, 22.87, 22.87], ['2026-09-14', 22.88, 22.94, 22.94], ['2026-09-21', 22.95, 22.99, 22.99]], M: [['2026-07-01', 22.13, 22.43, 22.43], ['2026-08-01', 22.44, 22.74, 22.74], ['2026-09-01', 22.75, 22.99, 22.99]], Q: [['2026-01-01', 20.32, 21.21, 21.21], ['2026-04-01', 21.22, 22.12, 22.12], ['2026-07-01', 22.13, 22.99, 22.99]], Y: [null, ['2025-01-01', 20, 20.31, 20.31], ['2026-01-01', 20.32, 22.99, 22.99]], ath: [[22.43, '2026-07-31'], [22.74, '2026-08-31']] });
       const meta = await readMeta(directory, 'VOLT');
       expect(meta.holdings.pages).toEqual(['holdings/001.json']);
       expect(meta.source.holdingsDownload).toBe(csvUrlFor('VOLT'));
