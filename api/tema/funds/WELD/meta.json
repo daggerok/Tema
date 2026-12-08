@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:02:50Z",
+  "generatedAt": "2026-12-08T14:43:53Z",
   "ticker": "WELD",
   "name": "WELD U.S. Manufacturing & Reshoring ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/weld",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/WELD-holdings-12042026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/WELD-holdings-12072026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/WELD",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-04)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-07)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": null
   },
   "nav": {
-    "display": "$50.00",
-    "value": 50,
-    "asOfDate": "Dec 04 2026"
+    "display": "$48.71",
+    "value": 48.71,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$49.88",
-    "value": 49.88,
-    "asOfDate": "Dec 04 2026"
+    "display": "$48.61",
+    "value": 48.61,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "-0.23%",
-    "value": -0.23
+    "display": "-0.21%",
+    "value": -0.21
   },
   "aum": {
-    "display": "$196,487,181",
-    "value": 196487181,
-    "asOfDate": "Dec 04 2026",
+    "display": "$191,438,862",
+    "value": 191438862,
+    "asOfDate": "Dec 07 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -133,8 +133,8 @@
     ],
     "pageSize": 250,
     "totalRows": 22,
-    "asOfDate": "2026-12-04",
-    "source": "Tema official daily holdings CSV (2026-12-04)"
+    "asOfDate": "2026-12-07",
+    "source": "Tema official daily holdings CSV (2026-12-07)"
   },
   "history": {
     "pages": [

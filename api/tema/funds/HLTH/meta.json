@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:16:19Z",
+  "generatedAt": "2026-12-08T14:43:44Z",
   "ticker": "HLTH",
   "name": "HLTH Healthcare AI ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/hlth",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/HLTH-holdings-12042026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/HLTH-holdings-12072026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/HLTH",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-04)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-07)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$28.09",
-    "value": 28.09,
-    "asOfDate": "Dec 04 2026"
+    "display": "$27.52",
+    "value": 27.52,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$28.16",
-    "value": 28.16,
-    "asOfDate": "Dec 04 2026"
+    "display": "$27.55",
+    "value": 27.55,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "0.25%",
-    "value": 0.25
+    "display": "0.10%",
+    "value": 0.1
   },
   "aum": {
-    "display": "$20,786,122",
-    "value": 20786122,
-    "asOfDate": "Dec 04 2026",
+    "display": "$20,365,675",
+    "value": 20365675,
+    "asOfDate": "Dec 07 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -120,16 +120,16 @@
     ],
     "pageSize": 250,
     "totalRows": 35,
-    "asOfDate": "2026-12-04",
-    "source": "Tema official daily holdings CSV (2026-12-04)"
+    "asOfDate": "2026-12-07",
+    "source": "Tema official daily holdings CSV (2026-12-07)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 98,
-    "asOfDate": "2026-12-07",
+    "totalRows": 99,
+    "asOfDate": "2026-12-08",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

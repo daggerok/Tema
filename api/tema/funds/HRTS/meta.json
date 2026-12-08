@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:16:20Z",
+  "generatedAt": "2026-12-08T14:43:45Z",
   "ticker": "HRTS",
   "name": "HRTS Heart & Health ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/hrts",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/HRTS-holdings-12042026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/HRTS-holdings-12072026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/HRTS",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-04)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-07)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": null
   },
   "nav": {
-    "display": "$39.70",
-    "value": 39.7,
-    "asOfDate": "Dec 04 2026"
+    "display": "$39.52",
+    "value": 39.52,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$39.73",
-    "value": 39.73,
-    "asOfDate": "Dec 04 2026"
+    "display": "$39.49",
+    "value": 39.49,
+    "asOfDate": "Dec 07 2026"
   },
   "premiumDiscount": {
-    "display": "0.09%",
-    "value": 0.09
+    "display": "-0.09%",
+    "value": -0.09
   },
   "aum": {
-    "display": "$58,752,772",
-    "value": 58752772,
-    "asOfDate": "Dec 04 2026",
+    "display": "$58,491,955",
+    "value": 58491955,
+    "asOfDate": "Dec 07 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -129,8 +129,8 @@
     ],
     "pageSize": 250,
     "totalRows": 45,
-    "asOfDate": "2026-12-04",
-    "source": "Tema official daily holdings CSV (2026-12-04)"
+    "asOfDate": "2026-12-07",
+    "source": "Tema official daily holdings CSV (2026-12-07)"
   },
   "history": {
     "pages": [
