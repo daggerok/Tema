@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:16:21Z",
+  "generatedAt": "2026-12-08T03:02:43Z",
   "ticker": "ICOM",
   "name": "Tema Commodity Income ETF",
   "category": "Equity",
@@ -86,7 +86,7 @@
     },
     "quarterEnd": {
       "asOfDate": "Dec 07 2026",
-      "mo1": -3.15,
+      "mo1": -3.79,
       "qtd": null,
       "ytd": null,
       "yr1": null,
@@ -94,7 +94,7 @@
       "yr5": null,
       "yr10": null,
       "sinceInception": null,
-      "mo1Text": "-3.15%",
+      "mo1Text": "-3.79%",
       "qtdText": "—",
       "ytdText": "—",
       "yr1Text": "—",
