@@ -938,6 +938,59 @@ describe('pipeline 4', () => {
       await rm(directory, { recursive: true, force: true });
     }
   });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    await withFeed(async (directory) => {
+      await runUpdater(feedConfig(directory, { TICKERS: 'VOLT' }), healthy(['VOLT'])); // Sep 1..29, closes 20 + 0.01 a day
+      const history = async () => Object.fromEntries(await Promise.all((await readdir(join(directory, 'funds', 'VOLT', 'history'))).sort().map(async (name) => [name, await readFile(join(directory, 'funds', 'VOLT', 'history', name), 'utf8')])));
+      const published = await history();
+      const before = await readMeta(directory, 'VOLT');
+      const lone = epoch('2026-10-12'); // 13 days after the last published day
+      let retry: unknown = null;
+      const chartUrls: string[] = [];
+      const yahoo = { fetch: async (input: string | URL) => {
+        const url = String(input);
+        if (url.includes('includePrePost=false')) return okResponse(JSON.stringify(SWING_CHART), 'application/json');
+        chartUrls.push(url);
+        return okResponse(JSON.stringify(url.includes('period1=0&') ? dailyChart('2026-10-12', 1) : retry ?? dailyChart('2026-10-12', 1)), 'application/json');
+      } };
+      const base = issuerFor(['VOLT']);
+      const issuer = { fetch: async (input: string | URL) => {
+        const response = await base.fetch(input);
+        return String(input) === 'https://temaetfs.com/volt' ? okResponse((await response.text()).replace('0.75%', '0.65%')) : response;
+      } };
+      const warned: string[] = [];
+      const realWarn = console.warn;
+      console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+      try {
+        // no overlap twice (Yahoo serves one bar of Oct 12): the history stays byte for byte, the new TER is published, not failed
+        expect(await runUpdater(feedConfig(directory, { TICKERS: 'VOLT' }), { issuer, yahoo, sec: downClient })).toMatchObject({ updatedCount: 1, failures: 0 });
+        expect(await history()).toEqual(published);
+        const after = await readMeta(directory, 'VOLT');
+        expect(JSON.stringify(after)).not.toBe(JSON.stringify(before));
+        expect((await readIndex(directory)).funds[0].terValue).toBe(0.65);
+        expect([after.history, after.returns, after.distributions]).toEqual([before.history, before.returns, before.distributions]);
+        expect(chartUrls.some((url) => url.includes(`period1=${epoch('2026-09-19')}&`))).toBe(true); // Sep 29 minus 10 days
+        expect(warned.filter((line) => line.startsWith('[ chart    ] VOLT:'))).toHaveLength(1);
+        expect(warned[warned.length - 1]).toContain('kept the published history');
+        expect(process.exitCode ?? 0).toBe(0);
+
+        // the request from Sep 19 overlaps the published days: joined, the history grows
+        const joined = dailyChart('2026-09-28', 15); // Sep 28..Oct 12: the closes go on from 20.27
+        const result = joined.chart.result[0];
+        result.indicators.quote[0].close = result.indicators.quote[0].close.map((close) => Math.round((close + 0.27) * 100) / 100);
+        result.indicators.adjclose[0].adjclose = result.indicators.quote[0].close;
+        retry = joined;
+        expect(lone).toBe(result.timestamp[result.timestamp.length - 1]);
+        await runUpdater(feedConfig(directory, { TICKERS: 'VOLT' }), { issuer, yahoo, sec: downClient });
+        expect((await readMeta(directory, 'VOLT')).history.totalRows).toBe(29 + 13);
+        expect(warned[warned.length - 1]).toContain('joined it');
+        expect(process.exitCode ?? 0).toBe(0);
+      } finally {
+        console.warn = realWarn;
+      }
+    });
+  });
 });
 
 describe('pipeline 5', () => {
