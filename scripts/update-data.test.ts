@@ -236,7 +236,7 @@ describe('controls', () => {
   });
 
   test('SEC_UA defaults to the daggerok contact, a protected value wins and the console line is redacted', () => {
-    expect(configFile.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(configFile.SEC_UA).toBe('');
     expect(readUpdaterConfig({}).secUserAgent).toBe(configFile.SEC_UA);
     expect(resolveControls(configFile, { SEC_UA: 'adv' }, { SEC_UA: 'in' }, { SEC_UA: 'protected' }).SEC_UA).toBe('protected');
     const lines: string[] = [];
@@ -1011,12 +1011,12 @@ describe('network', () => {
     const userAgents: Array<string | null> = [];
     let paced = 0;
     const retrying = createPacedHttpClient({
-      gate: { pace: async () => { paced += 1; } }, retries: 1, userAgent: 'Tema test runner example@example.com',
+      gate: { pace: async () => { paced += 1; } }, retries: 1, userAgent: 'Tema test runner test@invalid.test',
       fetchImpl: async (_input, init) => { userAgents.push(new Headers(init?.headers).get('user-agent')); return responses.shift()!; },
       sleep: async (milliseconds) => { waits.push(milliseconds); }, now: () => 0,
     });
     expect((await retrying.fetch('https://example.test/data')).status).toBe(200);
-    expect([paced, waits, userAgents]).toEqual([2, [2000], ['Tema test runner example@example.com', 'Tema test runner example@example.com']]);
+    expect([paced, waits, userAgents]).toEqual([2, [2000], ['Tema test runner test@invalid.test', 'Tema test runner test@invalid.test']]);
 
     let requests = 0;
     const flaky = createPacedHttpClient({
