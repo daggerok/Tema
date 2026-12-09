@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:10:00Z",
+  "generatedAt": "2026-12-09T17:07:07Z",
   "ticker": "DISK",
   "name": "DISK Memory ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/disk",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/DISK-holdings-12072026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/DISK-holdings-12082026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/DISK",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-07)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-08)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$22.57",
-    "value": 22.57,
-    "asOfDate": "Dec 07 2026"
+    "display": "$22.51",
+    "value": 22.51,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$22.23",
-    "value": 22.23,
-    "asOfDate": "Dec 07 2026"
+    "display": "$22.39",
+    "value": 22.39,
+    "asOfDate": "Dec 08 2026"
   },
   "premiumDiscount": {
-    "display": "-1.50%",
-    "value": -1.5
+    "display": "-0.55%",
+    "value": -0.55
   },
   "aum": {
-    "display": "$62,739,663",
-    "value": 62739663,
-    "asOfDate": "Dec 07 2026",
+    "display": "$62,589,972",
+    "value": 62589972,
+    "asOfDate": "Dec 08 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -120,16 +120,16 @@
     ],
     "pageSize": 250,
     "totalRows": 18,
-    "asOfDate": "2026-12-07",
-    "source": "Tema official daily holdings CSV (2026-12-07)"
+    "asOfDate": "2026-12-08",
+    "source": "Tema official daily holdings CSV (2026-12-08)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 113,
-    "asOfDate": "2026-12-08",
+    "totalRows": 114,
+    "asOfDate": "2026-12-09",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

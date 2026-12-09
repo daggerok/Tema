@@ -17,18 +17,6 @@
   ],
   "rows": [
     {
-      "Name": "CASH & CASH EQUIVALENTS",
-      "Ticker": "",
-      "Identifier": "CASH & CASH EQUIVALENTS",
-      "Weight": "28.53",
-      "Market Value": "17856502.71",
-      "Shares Held": "",
-      "Asset Category": "",
-      "Country": "",
-      "Sector": "",
-      "Cash": "Yes"
-    },
-    {
       "Name": "SK HYNIX INC",
       "Ticker": "000660 KS",
       "Identifier": "000660 KS",
@@ -219,6 +207,18 @@
       "Country": "China",
       "Sector": "Information Technology",
       "Cash": "No"
+    },
+    {
+      "Name": "CASH & CASH EQUIVALENTS",
+      "Ticker": "",
+      "Identifier": "CASH & CASH EQUIVALENTS",
+      "Weight": "0.84",
+      "Market Value": "526776.44",
+      "Shares Held": "",
+      "Asset Category": "",
+      "Country": "",
+      "Sector": "",
+      "Cash": "Yes"
     },
     {
       "Name": "SK HYNIX INC",
