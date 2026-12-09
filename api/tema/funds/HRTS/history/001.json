@@ -2,7 +2,7 @@
   "ticker": "HRTS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 764,
+  "totalRows": 763,
   "headers": [
     "Date",
     "NAV",
@@ -4586,12 +4586,6 @@
       "Date": "Dec 07 2026",
       "NAV": "",
       "Market Price": "39.486",
-      "Premium/Discount": ""
-    },
-    {
-      "Date": "Dec 08 2026",
-      "NAV": "",
-      "Market Price": "39.0961",
       "Premium/Discount": ""
     }
   ]
