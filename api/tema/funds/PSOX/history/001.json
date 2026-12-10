@@ -2,7 +2,7 @@
   "ticker": "PSOX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 81,
+  "totalRows": 82,
   "headers": [
     "Date",
     "NAV",
@@ -494,6 +494,12 @@
       "Date": "Dec 09 2026",
       "NAV": "",
       "Market Price": "31.129999",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 10 2026",
+      "NAV": "",
+      "Market Price": "31.1339",
       "Premium/Discount": ""
     }
   ]
