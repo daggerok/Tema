@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:07:12Z",
+  "generatedAt": "2026-12-10T14:32:49Z",
   "ticker": "LAZR",
   "name": "LAZR Photonics & Optical ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/lazr",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/LAZR-holdings-12082026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/LAZR-holdings-12092026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/LAZR",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-08)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-09)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$28.03",
-    "value": 28.03,
-    "asOfDate": "Dec 08 2026"
+    "display": "$28.54",
+    "value": 28.54,
+    "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$27.96",
-    "value": 27.96,
-    "asOfDate": "Dec 08 2026"
+    "display": "$28.79",
+    "value": 28.79,
+    "asOfDate": "Dec 09 2026"
   },
   "premiumDiscount": {
-    "display": "-0.26%",
-    "value": -0.26
+    "display": "0.86%",
+    "value": 0.86
   },
   "aum": {
-    "display": "$94,470,313",
-    "value": 94470313,
-    "asOfDate": "Dec 08 2026",
+    "display": "$96,194,339",
+    "value": 96194339,
+    "asOfDate": "Dec 09 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -120,16 +120,16 @@
     ],
     "pageSize": 250,
     "totalRows": 25,
-    "asOfDate": "2026-12-08",
-    "source": "Tema official daily holdings CSV (2026-12-08)"
+    "asOfDate": "2026-12-09",
+    "source": "Tema official daily holdings CSV (2026-12-09)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 114,
-    "asOfDate": "2026-12-09",
+    "totalRows": 115,
+    "asOfDate": "2026-12-10",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
