@@ -2,7 +2,7 @@
   "ticker": "ARMY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 305,
+  "totalRows": 306,
   "headers": [
     "Date",
     "NAV",
@@ -1838,6 +1838,12 @@
       "Date": "Dec 10 2026",
       "NAV": "",
       "Market Price": "23.299999",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 11 2026",
+      "NAV": "",
+      "Market Price": "23.110001",
       "Premium/Discount": ""
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:39:53Z",
+  "generatedAt": "2026-12-11T15:15:36Z",
   "ticker": "PSOX",
   "name": "PSOX MLCC & PowerSemi ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/psox",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/PSOX-holdings-12092026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/PSOX-holdings-12102026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/PSOX",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-09)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-10)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$30.47",
-    "value": 30.47,
-    "asOfDate": "Dec 09 2026"
+    "display": "$30.36",
+    "value": 30.36,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$31.13",
-    "value": 31.13,
-    "asOfDate": "Dec 09 2026"
+    "display": "$29.43",
+    "value": 29.43,
+    "asOfDate": "Dec 10 2026"
   },
   "premiumDiscount": {
-    "display": "2.18%",
-    "value": 2.18
+    "display": "-3.07%",
+    "value": -3.07
   },
   "aum": {
-    "display": "$2,437,638",
-    "value": 2437638,
-    "asOfDate": "Dec 09 2026",
+    "display": "$2,429,079",
+    "value": 2429079,
+    "asOfDate": "Dec 10 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -120,16 +120,16 @@
     ],
     "pageSize": 250,
     "totalRows": 22,
-    "asOfDate": "2026-12-09",
-    "source": "Tema official daily holdings CSV (2026-12-09)"
+    "asOfDate": "2026-12-10",
+    "source": "Tema official daily holdings CSV (2026-12-10)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 82,
-    "asOfDate": "2026-12-10",
+    "totalRows": 83,
+    "asOfDate": "2026-12-11",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
