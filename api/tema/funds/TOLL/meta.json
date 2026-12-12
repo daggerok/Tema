@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:15:38Z",
+  "generatedAt": "2026-12-12T14:52:15Z",
   "ticker": "TOLL",
   "name": "TOLL Durable Quality ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/toll",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/TOLL-holdings-12102026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/TOLL-holdings-12112026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/TOLL",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-10)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-11)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.55
   },
   "nav": {
-    "display": "$39.04",
-    "value": 39.04,
-    "asOfDate": "Dec 10 2026"
+    "display": "$39.43",
+    "value": 39.43,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$38.93",
-    "value": 38.93,
-    "asOfDate": "Dec 10 2026"
+    "display": "$39.40",
+    "value": 39.4,
+    "asOfDate": "Dec 11 2026"
   },
   "premiumDiscount": {
-    "display": "-0.29%",
-    "value": -0.29
+    "display": "-0.07%",
+    "value": -0.07
   },
   "aum": {
-    "display": "$75,350,666",
-    "value": 75350666,
-    "asOfDate": "Dec 10 2026",
+    "display": "$76,093,863",
+    "value": 76093863,
+    "asOfDate": "Dec 11 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -133,8 +133,8 @@
     ],
     "pageSize": 250,
     "totalRows": 38,
-    "asOfDate": "2026-12-10",
-    "source": "Tema official daily holdings CSV (2026-12-10)"
+    "asOfDate": "2026-12-11",
+    "source": "Tema official daily holdings CSV (2026-12-11)"
   },
   "history": {
     "pages": [
