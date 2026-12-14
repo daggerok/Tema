@@ -242,7 +242,7 @@ describe('controls', () => {
     const lines: string[] = [];
     console.log = (...values: unknown[]) => { lines.push(values.map(String).join(' ')); };
     printUpdaterConfig(readUpdaterConfig({}));
-    expect(lines.join('\n')).toContain('[ config   ] Tema ETFs updater:');
+    expect(lines.join('\n')).toContain('[ config    ] Tema ETFs updater:');
     expect(lines.join('\n')).not.toContain('gmail.com');
   });
 });
@@ -759,7 +759,7 @@ describe('pipeline 2', () => {
       await runUpdater(feedConfig(directory, { TICKERS: 'BBB' }), healthy(['AAA', 'BBB']));
       await runUpdater(feedConfig(directory, { TICKERS: 'BBB', MAX_FETCHES: '1' }), healthy(['AAA', 'BBB']));
       expect(await readFile(statePath, 'utf8')).toBe(stateBefore);
-      expect(lines.filter((line) => line.startsWith('[ cursor   ] TICKERS run'))).toEqual(['[ cursor   ] TICKERS run: cursor untouched', '[ cursor   ] TICKERS run: cursor untouched']);
+      expect(lines.filter((line) => line.startsWith('[ cursor    ] TICKERS run'))).toEqual(['[ cursor    ] TICKERS run: cursor untouched', '[ cursor    ] TICKERS run: cursor untouched']);
       expect(lines.some((line) => line.includes('full pass complete'))).toBe(false);
       console.log = () => undefined;
       await runUpdater(feedConfig(directory), healthy(['AAA', 'BBB']));
@@ -814,11 +814,11 @@ describe('pipeline 3', () => {
       console.log = (...values: unknown[]) => { lines.push(values.map(String).join(' ')); };
       let clock = 0;
       await runUpdater(feedConfig(directory, { CONCURRENCY: '2' }), healthy(['AAA', 'BBB']), { deadlineMs: 1500, now: () => (clock += 1000) });
-      const deadline = lines.findIndex((line) => line.startsWith('[ deadline ]'));
-      expect(lines.filter((line) => line.startsWith('[ deadline ]'))).toEqual(['[ deadline ] soft run deadline reached; 1 funds not started keep their published state']);
+      const deadline = lines.findIndex((line) => line.startsWith('[ deadline  ]'));
+      expect(lines.filter((line) => line.startsWith('[ deadline  ]'))).toEqual(['[ deadline  ] soft run deadline reached; 1 funds not started keep their published state']);
       expect(lines.findLastIndex((line) => /^\[\s*\d+\/\d+\s*\]/.test(line))).toBeLessThan(deadline);
-      expect(lines[deadline + 1]).toStartWith('[ done     ] ');
-      expect(lines[deadline + 2]).toStartWith('[ done     ] counts:');
+      expect(lines[deadline + 1]).toStartWith('[ done      ] ');
+      expect(lines[deadline + 2]).toStartWith('[ done      ] counts:');
     });
   });
 
@@ -971,7 +971,7 @@ describe('pipeline 4', () => {
         expect((await readIndex(directory)).funds[0].terValue).toBe(0.65);
         expect([after.history, after.returns, after.distributions]).toEqual([before.history, before.returns, before.distributions]);
         expect(chartUrls.some((url) => url.includes(`period1=${epoch('2026-09-19')}&`))).toBe(true); // Sep 29 minus 10 days
-        expect(warned.filter((line) => line.startsWith('[ chart    ] VOLT:'))).toHaveLength(1);
+        expect(warned.filter((line) => line.startsWith('[ chart     ] VOLT:'))).toHaveLength(1);
         expect(warned[warned.length - 1]).toContain('kept the published history');
         expect(process.exitCode ?? 0).toBe(0);
 
