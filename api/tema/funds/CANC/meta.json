@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:52:04Z",
+  "generatedAt": "2026-12-14T23:04:17Z",
   "ticker": "CANC",
   "name": "CANC Oncology ETF",
   "category": "Equity",
@@ -141,8 +141,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 837,
-    "asOfDate": "2026-12-11",
+    "totalRows": 838,
+    "asOfDate": "2026-12-14",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
