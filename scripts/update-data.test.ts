@@ -15,6 +15,7 @@ import {
   dividendYieldBasisFor, samePublishedContent, selectUpdateBatch, temaNportRows, temaSeriesName, updaterHelpText, withReturnsContract,
   writeJsonIfChanged, yahooChartUrl, holdingsGuard, yahooDistributionRows, yahooHistoryRows, buildTemaFundMeta, shiftIsoDate, allFundsFailed,
   retainCatalogEntries,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data.ts';
 
 // ---------------------------------------------------------------------------
@@ -245,6 +246,7 @@ describe('controls', () => {
     expect(lines.join('\n')).toContain('[ config    ] Tema ETFs updater:');
     expect(lines.join('\n')).not.toContain('gmail.com');
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
