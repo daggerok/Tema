@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:33:56Z",
+  "generatedAt": "2026-12-15T23:33:03Z",
   "ticker": "DSPY",
   "name": "DSPY S&P 500 Historical Weight ETF Strategy",
   "category": "Equity",
@@ -51,8 +51,8 @@
     "source": "Tema official fund page"
   },
   "yields": {
-    "dividendYield": 1,
-    "dividendYieldText": "1.00%",
+    "dividendYield": 1.01,
+    "dividendYieldText": "1.01%",
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Trailing 12-month Yahoo Finance chart distributions divided by latest market price",
     "distributionRate": null,
