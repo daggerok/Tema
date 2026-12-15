@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:22:13Z",
+  "generatedAt": "2026-12-15T15:34:06Z",
   "ticker": "WELD",
   "name": "WELD U.S. Manufacturing & Reshoring ETF",
   "category": "Equity",
@@ -141,8 +141,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 902,
-    "asOfDate": "2026-12-14",
+    "totalRows": 903,
+    "asOfDate": "2026-12-15",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

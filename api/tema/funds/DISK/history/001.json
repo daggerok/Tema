@@ -2,7 +2,7 @@
   "ticker": "DISK",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 117,
+  "totalRows": 118,
   "headers": [
     "Date",
     "NAV",
@@ -710,6 +710,12 @@
       "Date": "Dec 14 2026",
       "NAV": "",
       "Market Price": "21.559999",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 15 2026",
+      "NAV": "",
+      "Market Price": "21.424999",
       "Premium/Discount": ""
     }
   ]
