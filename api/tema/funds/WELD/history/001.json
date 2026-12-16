@@ -2,7 +2,7 @@
   "ticker": "WELD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 903,
+  "totalRows": 902,
   "headers": [
     "Date",
     "NAV",
@@ -5420,12 +5420,6 @@
       "Date": "Dec 14 2026",
       "NAV": "",
       "Market Price": "47.029999",
-      "Premium/Discount": ""
-    },
-    {
-      "Date": "Dec 15 2026",
-      "NAV": "",
-      "Market Price": "46.209999",
       "Premium/Discount": ""
     }
   ]

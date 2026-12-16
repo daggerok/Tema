@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:33:58Z",
+  "generatedAt": "2026-12-16T06:39:47Z",
   "ticker": "HRTS",
   "name": "HRTS Heart & Health ETF",
   "category": "Equity",
@@ -137,8 +137,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 769,
-    "asOfDate": "2026-12-15",
+    "totalRows": 768,
+    "asOfDate": "2026-12-14",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:33:52Z",
+  "generatedAt": "2026-12-16T06:39:41Z",
   "ticker": "ARMY",
   "name": "ARMY International Defense ETF",
   "category": "Equity",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 308,
-    "asOfDate": "2026-12-15",
+    "totalRows": 307,
+    "asOfDate": "2026-12-14",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

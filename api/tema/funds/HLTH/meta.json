@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:33:57Z",
+  "generatedAt": "2026-12-16T06:39:46Z",
   "ticker": "HLTH",
   "name": "HLTH Healthcare AI ETF",
   "category": "Equity",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 104,
-    "asOfDate": "2026-12-15",
+    "totalRows": 103,
+    "asOfDate": "2026-12-14",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
