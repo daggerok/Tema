@@ -2,7 +2,7 @@
   "ticker": "PSOX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 84,
+  "totalRows": 88,
   "headers": [
     "Date",
     "NAV",
@@ -512,6 +512,30 @@
       "Date": "Dec 14 2026",
       "NAV": "",
       "Market Price": "28.32",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 15 2026",
+      "NAV": "",
+      "Market Price": "28.27",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 16 2026",
+      "NAV": "",
+      "Market Price": "30.120001",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 17 2026",
+      "NAV": "",
+      "Market Price": "32.509998",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 18 2026",
+      "NAV": "",
+      "Market Price": "32.110001",
       "Premium/Discount": ""
     }
   ]

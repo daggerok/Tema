@@ -2,7 +2,7 @@
   "ticker": "ARMY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 307,
+  "totalRows": 311,
   "headers": [
     "Date",
     "NAV",
@@ -1850,6 +1850,30 @@
       "Date": "Dec 14 2026",
       "NAV": "",
       "Market Price": "22.961",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 15 2026",
+      "NAV": "",
+      "Market Price": "23.048",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 16 2026",
+      "NAV": "",
+      "Market Price": "22.67",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 17 2026",
+      "NAV": "",
+      "Market Price": "22.771999",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 18 2026",
+      "NAV": "",
+      "Market Price": "22.9",
       "Premium/Discount": ""
     }
   ]

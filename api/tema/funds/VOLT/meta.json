@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:39:54Z",
+  "generatedAt": "2026-12-18T18:12:31Z",
   "ticker": "VOLT",
   "name": "VOLT Electrification ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/volt",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/VOLT-holdings-12142026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/VOLT-holdings-12172026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/VOLT",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-14)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-17)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$31.65",
-    "value": 31.65,
-    "asOfDate": "Dec 14 2026"
+    "display": "$33.28",
+    "value": 33.28,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$31.59",
-    "value": 31.59,
-    "asOfDate": "Dec 14 2026"
+    "display": "$33.25",
+    "value": 33.25,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "-0.18%",
-    "value": -0.18
+    "display": "-0.09%",
+    "value": -0.09
   },
   "aum": {
-    "display": "$594,981,058",
-    "value": 594981058,
-    "asOfDate": "Dec 14 2026",
+    "display": "$614,687,225",
+    "value": 614687225,
+    "asOfDate": "Dec 17 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -129,16 +129,16 @@
     ],
     "pageSize": 250,
     "totalRows": 27,
-    "asOfDate": "2026-12-14",
-    "source": "Tema official daily holdings CSV (2026-12-14)"
+    "asOfDate": "2026-12-17",
+    "source": "Tema official daily holdings CSV (2026-12-17)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 507,
-    "asOfDate": "2026-12-14",
+    "totalRows": 511,
+    "asOfDate": "2026-12-18",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:39:55Z",
+  "generatedAt": "2026-12-18T18:12:32Z",
   "ticker": "WELD",
   "name": "WELD U.S. Manufacturing & Reshoring ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/weld",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/WELD-holdings-12142026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/WELD-holdings-12172026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/WELD",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-14)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-17)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": null
   },
   "nav": {
-    "display": "$47.13",
-    "value": 47.13,
-    "asOfDate": "Dec 14 2026"
+    "display": "$48.65",
+    "value": 48.65,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$47.03",
-    "value": 47.03,
-    "asOfDate": "Dec 14 2026"
+    "display": "$48.60",
+    "value": 48.6,
+    "asOfDate": "Dec 17 2026"
   },
   "premiumDiscount": {
-    "display": "-0.21%",
-    "value": -0.21
+    "display": "-0.11%",
+    "value": -0.11
   },
   "aum": {
-    "display": "$175,321,720",
-    "value": 175321720,
-    "asOfDate": "Dec 14 2026",
+    "display": "$175,631,398",
+    "value": 175631398,
+    "asOfDate": "Dec 17 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -133,16 +133,16 @@
     ],
     "pageSize": 250,
     "totalRows": 24,
-    "asOfDate": "2026-12-14",
-    "source": "Tema official daily holdings CSV (2026-12-14)"
+    "asOfDate": "2026-12-17",
+    "source": "Tema official daily holdings CSV (2026-12-17)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 902,
-    "asOfDate": "2026-12-14",
+    "totalRows": 906,
+    "asOfDate": "2026-12-18",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
