@@ -2,7 +2,7 @@
   "ticker": "CANC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 843,
+  "totalRows": 844,
   "headers": [
     "Date",
     "NAV",
@@ -5066,6 +5066,12 @@
       "Date": "Dec 21 2026",
       "NAV": "",
       "Market Price": "40.502998",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 23 2026",
+      "NAV": "",
+      "Market Price": "40.400002",
       "Premium/Discount": ""
     }
   ]
