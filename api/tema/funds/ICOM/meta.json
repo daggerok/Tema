@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:38:43Z",
+  "generatedAt": "2026-12-23T21:59:57Z",
   "ticker": "ICOM",
   "name": "Tema Commodity Income ETF",
   "category": "Equity",
@@ -85,8 +85,8 @@
       "sinceInceptionText": "—"
     },
     "quarterEnd": {
-      "asOfDate": "Dec 23 2026",
-      "mo1": 2.59,
+      "asOfDate": "Dec 21 2026",
+      "mo1": 4.35,
       "qtd": null,
       "ytd": null,
       "yr1": null,
@@ -94,7 +94,7 @@
       "yr5": null,
       "yr10": null,
       "sinceInception": null,
-      "mo1Text": "2.59%",
+      "mo1Text": "4.35%",
       "qtdText": "—",
       "ytdText": "—",
       "yr1Text": "—",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 43,
-    "asOfDate": "2026-12-23",
+    "totalRows": 42,
+    "asOfDate": "2026-12-21",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

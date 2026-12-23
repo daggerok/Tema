@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:38:47Z",
+  "generatedAt": "2026-12-23T22:00:01Z",
   "ticker": "THRU",
   "name": "Tema Commodity Infrastructure ETF",
   "category": "Equity",
@@ -86,7 +86,7 @@
     },
     "quarterEnd": {
       "asOfDate": "Dec 23 2026",
-      "mo1": 5.42,
+      "mo1": 5.77,
       "qtd": null,
       "ytd": null,
       "yr1": null,
@@ -94,7 +94,7 @@
       "yr5": null,
       "yr10": null,
       "sinceInception": null,
-      "mo1Text": "5.42%",
+      "mo1Text": "5.77%",
       "qtdText": "—",
       "ytdText": "—",
       "yr1Text": "—",
