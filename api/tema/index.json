@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T01:32:39Z",
-  "catalogReadAt": "2026-12-23T01:32:39Z",
+  "generatedAt": "2026-12-23T06:07:48Z",
+  "catalogReadAt": "2026-12-23T06:07:48Z",
   "source": {
     "catalog": "https://temaetfs.com/funds",
     "holdings": "Tema ETFs official fund pages and daily HubSpot CSVs",
@@ -10,7 +10,7 @@
   "counts": {
     "funds": 16,
     "holdings": 1008,
-    "history": 5480
+    "history": 5478
   },
   "funds": [
     {
@@ -671,25 +671,25 @@
         "cagr5y": null,
         "cagr10y": null,
         "siAnn": 17.62,
-        "dividendYield": 0.96,
-        "dividendYieldText": "0.96%",
+        "dividendYield": 0.95,
+        "dividendYieldText": "0.95%",
         "secYield": null,
         "secYieldText": "—",
         "dividendYieldBasis": "computed-trailing-12m",
         "week52Low": 55.658,
         "week52High": 68.42,
-        "range52w": 67.33,
-        "range52wClose": 64.2501,
-        "range52wAsOf": "2026-12-22",
+        "range52w": 71.09,
+        "range52wClose": 64.73,
+        "range52wAsOf": "2026-12-21",
         "range52wSince": null,
         "range52wBasis": "Market Price",
-        "pctFrom52wHigh": -6.09,
+        "pctFrom52wHigh": -5.39,
         "athPrice": 68.42,
         "athDate": "2026-08-14",
         "athBasis": "daily closes since 2025-04-02",
-        "pctFromAth": -6.09,
-        "volatility1y": 14.59,
-        "sigmaFromMean60d": -0.55,
+        "pctFromAth": -5.39,
+        "volatility1y": 14.58,
+        "sigmaFromMean60d": -0.28,
         "high60d": 67.22,
         "low60d": 60.905,
         "dividendRate": 0.618,
@@ -700,11 +700,11 @@
         "dividendCut10y": null,
         "paymentsPerYear": 4,
         "payFrequency": "quarterly",
-        "perf1y": 9.29,
+        "perf1y": 10.81,
         "perf3y": null,
         "perf5y": null,
         "perf10y": null,
-        "perfSi": 28.56,
+        "perfSi": 29.52,
         "maxDrawdown1y": -10.73,
         "maxDrawdown3y": null,
         "maxDrawdown5y": null,
@@ -736,7 +736,7 @@
         "performanceAsOf": "2026-11-30"
       },
       "holdings": 506,
-      "history": 434
+      "history": 433
     },
     {
       "ticker": "HLTH",
@@ -1805,8 +1805,8 @@
           "sinceInceptionText": "—"
         },
         "quarterEnd": {
-          "asOfDate": "Dec 22 2026",
-          "mo1": 6.38,
+          "asOfDate": "Dec 21 2026",
+          "mo1": 6.08,
           "qtd": null,
           "ytd": null,
           "yr1": null,
@@ -1814,7 +1814,7 @@
           "yr5": null,
           "yr10": null,
           "sinceInception": null,
-          "mo1Text": "6.38%",
+          "mo1Text": "6.08%",
           "qtdText": "—",
           "ytdText": "—",
           "yr1Text": "—",
@@ -1841,16 +1841,16 @@
         "dividendYieldBasis": null,
         "week52Low": 23.03,
         "week52High": 25.82,
-        "range52w": 52.69,
-        "range52wClose": 24.5,
-        "range52wAsOf": "2026-12-22",
+        "range52w": 50.18,
+        "range52wClose": 24.43,
+        "range52wAsOf": "2026-12-21",
         "range52wSince": "2026-10-22",
         "range52wBasis": "Market Price",
-        "pctFrom52wHigh": -5.11,
+        "pctFrom52wHigh": -5.38,
         "athPrice": 25.82,
         "athDate": "2026-10-30",
         "athBasis": "daily closes since 2026-10-22",
-        "pctFromAth": -5.11,
+        "pctFromAth": -5.38,
         "volatility1y": null,
         "sigmaFromMean60d": null,
         "high60d": null,
@@ -1899,7 +1899,7 @@
         "performanceAsOf": "2026-11-30"
       },
       "holdings": 35,
-      "history": 43
+      "history": 42
     },
     {
       "ticker": "TOLL",

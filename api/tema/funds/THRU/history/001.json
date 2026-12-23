@@ -2,7 +2,7 @@
   "ticker": "THRU",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 43,
+  "totalRows": 42,
   "headers": [
     "Date",
     "NAV",
@@ -260,12 +260,6 @@
       "Date": "Dec 21 2026",
       "NAV": "",
       "Market Price": "24.43",
-      "Premium/Discount": ""
-    },
-    {
-      "Date": "Dec 22 2026",
-      "NAV": "",
-      "Market Price": "24.5",
       "Premium/Discount": ""
     }
   ]
