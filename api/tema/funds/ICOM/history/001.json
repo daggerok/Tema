@@ -2,7 +2,7 @@
   "ticker": "ICOM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 37,
+  "totalRows": 42,
   "headers": [
     "Date",
     "NAV",
@@ -230,6 +230,36 @@
       "Date": "Dec 14 2026",
       "NAV": "",
       "Market Price": "21.43",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 15 2026",
+      "NAV": "",
+      "Market Price": "21.139999",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 16 2026",
+      "NAV": "",
+      "Market Price": "21.07",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 17 2026",
+      "NAV": "",
+      "Market Price": "21.66",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 18 2026",
+      "NAV": "",
+      "Market Price": "21.83",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 21 2026",
+      "NAV": "",
+      "Market Price": "22.059999",
       "Premium/Discount": ""
     }
   ]

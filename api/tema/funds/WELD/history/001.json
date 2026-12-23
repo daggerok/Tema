@@ -2,7 +2,7 @@
   "ticker": "WELD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 902,
+  "totalRows": 907,
   "headers": [
     "Date",
     "NAV",
@@ -5420,6 +5420,36 @@
       "Date": "Dec 14 2026",
       "NAV": "",
       "Market Price": "47.029999",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 15 2026",
+      "NAV": "",
+      "Market Price": "46.209999",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 16 2026",
+      "NAV": "",
+      "Market Price": "47.259998",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 17 2026",
+      "NAV": "",
+      "Market Price": "48.599998",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 18 2026",
+      "NAV": "",
+      "Market Price": "48.900002",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 21 2026",
+      "NAV": "",
+      "Market Price": "49.68",
       "Premium/Discount": ""
     }
   ]

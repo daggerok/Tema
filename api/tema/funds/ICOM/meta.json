@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:39:48Z",
+  "generatedAt": "2026-12-22T22:12:23Z",
   "ticker": "ICOM",
   "name": "Tema Commodity Income ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/icom",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/ICOM-holdings-12142026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/ICOM-holdings-12212026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/ICOM",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-14)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-21)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$21.49",
-    "value": 21.49,
-    "asOfDate": "Dec 14 2026"
+    "display": "$22.10",
+    "value": 22.1,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$21.43",
-    "value": 21.43,
-    "asOfDate": "Dec 14 2026"
+    "display": "$22.06",
+    "value": 22.06,
+    "asOfDate": "Dec 21 2026"
   },
   "premiumDiscount": {
-    "display": "-0.26%",
-    "value": -0.26
+    "display": "-0.18%",
+    "value": -0.18
   },
   "aum": {
-    "display": "$644,591",
-    "value": 644591,
-    "asOfDate": "Dec 14 2026",
+    "display": "$662,968",
+    "value": 662968,
+    "asOfDate": "Dec 21 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -85,8 +85,8 @@
       "sinceInceptionText": "—"
     },
     "quarterEnd": {
-      "asOfDate": "Dec 14 2026",
-      "mo1": -9.69,
+      "asOfDate": "Dec 21 2026",
+      "mo1": 4.35,
       "qtd": null,
       "ytd": null,
       "yr1": null,
@@ -94,7 +94,7 @@
       "yr5": null,
       "yr10": null,
       "sinceInception": null,
-      "mo1Text": "-9.69%",
+      "mo1Text": "4.35%",
       "qtdText": "—",
       "ytdText": "—",
       "yr1Text": "—",
@@ -120,16 +120,16 @@
     ],
     "pageSize": 250,
     "totalRows": 35,
-    "asOfDate": "2026-12-14",
-    "source": "Tema official daily holdings CSV (2026-12-14)"
+    "asOfDate": "2026-12-21",
+    "source": "Tema official daily holdings CSV (2026-12-21)"
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 37,
-    "asOfDate": "2026-12-14",
+    "totalRows": 42,
+    "asOfDate": "2026-12-21",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

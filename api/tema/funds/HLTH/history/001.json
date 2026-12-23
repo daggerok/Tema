@@ -2,7 +2,7 @@
   "ticker": "HLTH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 103,
+  "totalRows": 108,
   "headers": [
     "Date",
     "NAV",
@@ -626,6 +626,36 @@
       "Date": "Dec 14 2026",
       "NAV": "",
       "Market Price": "26.190001",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 15 2026",
+      "NAV": "",
+      "Market Price": "26.02",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 16 2026",
+      "NAV": "",
+      "Market Price": "27.18",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 17 2026",
+      "NAV": "",
+      "Market Price": "28.25",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 18 2026",
+      "NAV": "",
+      "Market Price": "28.07",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 21 2026",
+      "NAV": "",
+      "Market Price": "28.34",
       "Premium/Discount": ""
     }
   ]
