@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:00:01Z",
+  "generatedAt": "2026-12-24T01:39:26Z",
   "ticker": "THRU",
   "name": "Tema Commodity Infrastructure ETF",
   "category": "Equity",
@@ -128,7 +128,7 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 43,
+    "totalRows": 44,
     "asOfDate": "2026-12-23",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }

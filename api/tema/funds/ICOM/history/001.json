@@ -2,7 +2,7 @@
   "ticker": "ICOM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 42,
+  "totalRows": 43,
   "headers": [
     "Date",
     "NAV",
@@ -260,6 +260,12 @@
       "Date": "Dec 21 2026",
       "NAV": "",
       "Market Price": "22.059999",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "Dec 22 2026",
+      "NAV": "",
+      "Market Price": "22.17",
       "Premium/Discount": ""
     }
   ]
