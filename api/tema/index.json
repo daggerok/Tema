@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T19:35:50Z",
-  "catalogReadAt": "2026-12-24T19:35:50Z",
+  "generatedAt": "2026-12-24T22:03:53Z",
+  "catalogReadAt": "2026-12-24T22:03:53Z",
   "source": {
     "catalog": "https://temaetfs.com/funds",
     "holdings": "Tema ETFs official fund pages and daily HubSpot CSVs",
@@ -10,7 +10,7 @@
   "counts": {
     "funds": 16,
     "holdings": 1009,
-    "history": 5523
+    "history": 5521
   },
   "funds": [
     {
@@ -1077,8 +1077,8 @@
           "sinceInceptionText": "—"
         },
         "quarterEnd": {
-          "asOfDate": "Dec 24 2026",
-          "mo1": 4.05,
+          "asOfDate": "Dec 23 2026",
+          "mo1": 2.82,
           "qtd": null,
           "ytd": null,
           "yr1": null,
@@ -1086,7 +1086,7 @@
           "yr5": null,
           "yr10": null,
           "sinceInception": null,
-          "mo1Text": "4.05%",
+          "mo1Text": "2.82%",
           "qtdText": "—",
           "ytdText": "—",
           "yr1Text": "—",
@@ -1113,16 +1113,16 @@
         "dividendYieldBasis": null,
         "week52Low": 21.07,
         "week52High": 25.01,
-        "range52w": 32.74,
-        "range52wClose": 22.36,
-        "range52wAsOf": "2026-12-24",
+        "range52w": 29.19,
+        "range52wClose": 22.22,
+        "range52wAsOf": "2026-12-23",
         "range52wSince": "2026-10-22",
         "range52wBasis": "Market Price",
-        "pctFrom52wHigh": -10.6,
+        "pctFrom52wHigh": -11.16,
         "athPrice": 25.01,
         "athDate": "2026-10-28",
         "athBasis": "daily closes since 2026-10-22",
-        "pctFromAth": -10.6,
+        "pctFromAth": -11.16,
         "volatility1y": null,
         "sigmaFromMean60d": null,
         "high60d": null,
@@ -1166,12 +1166,12 @@
         "relStrength3mQqq": null,
         "stressReturnQqq": null,
         "stressBasisQqq": null,
-        "benchmarkAsOf": "2026-12-24",
+        "benchmarkAsOf": "2026-12-23",
         "returnsBasis": "derived from Yahoo Finance adjusted close at the last completed month-end (total-return proxy estimate, not official Tema NAV total returns)",
         "performanceAsOf": "2026-11-30"
       },
       "holdings": 35,
-      "history": 45
+      "history": 44
     },
     {
       "ticker": "LAZR",
@@ -1805,8 +1805,8 @@
           "sinceInceptionText": "—"
         },
         "quarterEnd": {
-          "asOfDate": "Dec 24 2026",
-          "mo1": 6.61,
+          "asOfDate": "Dec 23 2026",
+          "mo1": 5.77,
           "qtd": null,
           "ytd": null,
           "yr1": null,
@@ -1814,7 +1814,7 @@
           "yr5": null,
           "yr10": null,
           "sinceInception": null,
-          "mo1Text": "6.61%",
+          "mo1Text": "5.77%",
           "qtdText": "—",
           "ytdText": "—",
           "yr1Text": "—",
@@ -1841,16 +1841,16 @@
         "dividendYieldBasis": null,
         "week52Low": 23.03,
         "week52High": 25.82,
-        "range52w": 65.23,
-        "range52wClose": 24.85,
-        "range52wAsOf": "2026-12-24",
+        "range52w": 55.56,
+        "range52wClose": 24.58,
+        "range52wAsOf": "2026-12-23",
         "range52wSince": "2026-10-22",
         "range52wBasis": "Market Price",
-        "pctFrom52wHigh": -3.76,
+        "pctFrom52wHigh": -4.8,
         "athPrice": 25.82,
         "athDate": "2026-10-30",
         "athBasis": "daily closes since 2026-10-22",
-        "pctFromAth": -3.76,
+        "pctFromAth": -4.8,
         "volatility1y": null,
         "sigmaFromMean60d": null,
         "high60d": null,
@@ -1894,12 +1894,12 @@
         "relStrength3mQqq": null,
         "stressReturnQqq": null,
         "stressBasisQqq": null,
-        "benchmarkAsOf": "2026-12-24",
+        "benchmarkAsOf": "2026-12-23",
         "returnsBasis": "derived from Yahoo Finance adjusted close at the last completed month-end (total-return proxy estimate, not official Tema NAV total returns)",
         "performanceAsOf": "2026-11-30"
       },
       "holdings": 35,
-      "history": 45
+      "history": 44
     },
     {
       "ticker": "TOLL",
