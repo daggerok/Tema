@@ -487,6 +487,16 @@ describe('metrics', () => {
     expect([result.monthEnd.asOfDate, result.quarterEnd.asOfDate]).toEqual(['Jun 30 2026', 'Jun 30 2026']);
   });
 
+  test('bad first days are no base for a return, an unadjusted split leaves no return since inception (CANC, review B-21)', () => {
+    const day = (date: string, close: number) => ({ date, close, adjClose: close, volume: 1 });
+    const derive = (days: ReturnType<typeof day>[]) => deriveTemaMetrics({ days, dividends: [], currency: 'USD', exchangeName: 'Nasdaq', longName: 'CANC', regularMarketPrice: null, regularMarketTime: null, firstTradeDate: null }).metrics;
+    const good = [day('2023-08-16', 20), day('2023-08-17', 20), day('2024-08-16', 25), day('2025-08-16', 30)];
+    expect(derive([day('2023-08-14', 3.64), day('2023-08-15', 3.04), ...good])).toEqual(derive(good));
+    expect(derive(good).siAnn).toBe(22.46);
+    const split = derive([day('2023-08-16', 200), day('2024-02-16', 250), day('2024-02-20', 25), day('2024-08-16', 25), day('2025-08-16', 30)]);
+    expect([split.tr1y, split.siAnn]).toEqual([20, null]);
+  });
+
   test('a young fund and absent dividends give null, never 0; since-inception needs a year of history', () => {
     const young = deriveTemaMetrics(parseYahooChart(dailyChart('2026-09-01', 29)));
     expect([young.metrics.tr1y, young.metrics.tr3y, young.metrics.tr5y, young.metrics.tr10y, young.metrics.cagr3y, young.dividendYield]).toEqual([null, null, null, null, null, null]);
