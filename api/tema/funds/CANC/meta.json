@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:30:39Z",
+  "generatedAt": "2026-12-25T03:54:24Z",
   "ticker": "CANC",
   "name": "CANC Oncology ETF",
   "category": "Equity",
@@ -36,9 +36,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$40.64",
-    "value": 40.6406,
-    "asOfDate": "Dec 24 2026"
+    "display": "$40.43",
+    "value": 40.43,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "-0.05%",
@@ -74,7 +74,7 @@
       "yr3": 22.18,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 112.73,
+      "sinceInception": 19.02,
       "mo1Text": "0.19%",
       "qtdText": "0.86%",
       "ytdText": "22.03%",
@@ -82,7 +82,7 @@
       "yr3Text": "22.18%",
       "yr5Text": "—",
       "yr10Text": "—",
-      "sinceInceptionText": "112.73%"
+      "sinceInceptionText": "19.02%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -93,7 +93,7 @@
       "yr3": 23.32,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 120.87,
+      "sinceInception": 19.8,
       "mo1Text": "-3.47%",
       "qtdText": "1.87%",
       "ytdText": "21.00%",
@@ -101,7 +101,7 @@
       "yr3Text": "23.32%",
       "yr5Text": "—",
       "yr10Text": "—",
-      "sinceInceptionText": "120.87%"
+      "sinceInceptionText": "19.80%"
     }
   },
   "distributions": {
@@ -141,8 +141,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 845,
-    "asOfDate": "2026-12-23",
+    "totalRows": 846,
+    "asOfDate": "2026-12-24",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
