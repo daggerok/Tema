@@ -1,4 +1,5 @@
 name: Update Tema ETFs data
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('Update Tema ETFs data [{0}]', join(inputs.*, ' ')) || 'Update Tema ETFs data' }}
 
 on:
   schedule:
