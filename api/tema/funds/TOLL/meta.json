@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:30:50Z",
+  "generatedAt": "2026-12-25T04:43:41Z",
   "ticker": "TOLL",
   "name": "TOLL Durable Quality ETF",
   "category": "Equity",
@@ -36,9 +36,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$40.63",
-    "value": 40.6267,
-    "asOfDate": "Dec 24 2026"
+    "display": "$40.55",
+    "value": 40.55,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "0.00%",
@@ -141,8 +141,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 909,
-    "asOfDate": "2026-12-23",
+    "totalRows": 910,
+    "asOfDate": "2026-12-24",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

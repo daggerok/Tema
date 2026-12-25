@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:30:46Z",
+  "generatedAt": "2026-12-25T04:43:37Z",
   "ticker": "LAZR",
   "name": "LAZR Photonics & Optical ETF",
   "category": "Equity",
@@ -36,9 +36,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$31.33",
-    "value": 31.33,
-    "asOfDate": "Dec 24 2026"
+    "display": "$31.32",
+    "value": 31.32,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "0.28%",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 124,
-    "asOfDate": "2026-12-23",
+    "totalRows": 125,
+    "asOfDate": "2026-12-24",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

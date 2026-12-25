@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:30:38Z",
+  "generatedAt": "2026-12-25T04:43:29Z",
   "ticker": "ARMY",
   "name": "ARMY International Defense ETF",
   "category": "Equity",
@@ -36,9 +36,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$24.21",
-    "value": 24.2122,
-    "asOfDate": "Dec 24 2026"
+    "display": "$24.06",
+    "value": 24.06,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "0.27%",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 314,
-    "asOfDate": "2026-12-23",
+    "totalRows": 315,
+    "asOfDate": "2026-12-24",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

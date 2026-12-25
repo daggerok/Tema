@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:30:41Z",
+  "generatedAt": "2026-12-25T04:43:32Z",
   "ticker": "DISK",
   "name": "DISK Memory ETF",
   "category": "Equity",
@@ -36,9 +36,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$22.19",
-    "value": 22.19,
-    "asOfDate": "Dec 24 2026"
+    "display": "$22.56",
+    "value": 22.56,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "1.23%",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 124,
-    "asOfDate": "2026-12-23",
+    "totalRows": 125,
+    "asOfDate": "2026-12-24",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:30:52Z",
+  "generatedAt": "2026-12-25T04:43:43Z",
   "ticker": "WELD",
   "name": "WELD U.S. Manufacturing & Reshoring ETF",
   "category": "Equity",
@@ -36,9 +36,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$50.01",
-    "value": 50.01,
-    "asOfDate": "Dec 24 2026"
+    "display": "$49.84",
+    "value": 49.84,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "-0.24%",
@@ -141,8 +141,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 909,
-    "asOfDate": "2026-12-23",
+    "totalRows": 910,
+    "asOfDate": "2026-12-24",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

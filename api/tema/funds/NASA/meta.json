@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:30:47Z",
+  "generatedAt": "2026-12-25T04:43:38Z",
   "ticker": "NASA",
   "name": "NASA Space Innovators ETF",
   "category": "Equity",
@@ -36,9 +36,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$20.59",
-    "value": 20.59,
-    "asOfDate": "Dec 24 2026"
+    "display": "$20.82",
+    "value": 20.82,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "0.36%",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 186,
-    "asOfDate": "2026-12-23",
+    "totalRows": 187,
+    "asOfDate": "2026-12-24",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }

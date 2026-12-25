@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:30:40Z",
+  "generatedAt": "2026-12-25T04:43:31Z",
   "ticker": "DICE",
   "name": "DICE Trading & Prediction Markets ETF",
   "category": "Equity",
@@ -36,9 +36,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$20.18",
-    "value": 20.1818,
-    "asOfDate": "Dec 24 2026"
+    "display": "$19.93",
+    "value": 19.93,
+    "asOfDate": "Dec 23 2026"
   },
   "premiumDiscount": {
     "display": "0.08%",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 75,
-    "asOfDate": "2026-12-23",
+    "totalRows": 76,
+    "asOfDate": "2026-12-24",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
