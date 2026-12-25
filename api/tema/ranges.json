@@ -1,6 +1,6 @@
 {
 "schemaVersion": 1,
-"generatedAt": "2026-12-25T04:43:51Z",
+"generatedAt": "2026-12-25T19:23:06Z",
 "basis": "Close",
 "source": "Yahoo Finance public chart API (split-adjusted daily close)",
 "windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
@@ -10,7 +10,7 @@
 "CANC": {"asOf":"2026-12-24","close":40.641,"since":"2023-08-14","low":[40.02,39.863,37.517,37.517,34.03,20.98,20.98,null,null],"high":[40.781,43.99,43.99,45.236,45.236,45.236,45.236,null,null]},
 "DICE": {"asOf":"2026-12-24","close":20.18,"since":"2026-09-09","low":[19.45,18.8,18.8,null,null,null,null,null,null],"high":[20.18,20.18,25.72,null,null,null,null,null,null]},
 "DISK": {"asOf":"2026-12-24","close":22.19,"since":"2026-06-30","low":[22.19,19.43,18.46,null,null,null,null,null,null],"high":[24.33,25.03,39.91,null,null,null,null,null,null]},
-"DSPY": {"asOf":"2026-12-24","close":65.4171,"since":"2025-04-02","low":[63.6,61.19,60.905,60.905,55.658,null,null,null,null],"high":[65.4171,65.4171,67.22,68.42,68.42,null,null,null,null]},
+"DSPY": {"asOf":"2026-12-24","close":65.417,"since":"2025-04-02","low":[63.6,61.19,60.905,60.905,55.658,null,null,null,null],"high":[65.417,65.417,67.22,68.42,68.42,null,null,null,null]},
 "HLTH": {"asOf":"2026-12-24","close":27.91,"since":"2026-07-21","low":[27.64,25.86,23.69,null,null,null,null,null,null],"high":[28.34,28.43,30.57,null,null,null,null,null,null]},
 "HRTS": {"asOf":"2026-12-24","close":38.695,"since":"2023-11-21","low":[38.194,37.918,35.674,35.096,32.594,26.25,26.25,null,null],"high":[38.695,39.732,39.842,39.842,39.842,39.842,39.842,null,null]},
 "ICOM": {"asOf":"2026-12-24","close":22.36,"since":"2026-10-22","low":[21.66,21.07,null,null,null,null,null,null,null],"high":[22.36,22.88,null,null,null,null,null,null,null]},

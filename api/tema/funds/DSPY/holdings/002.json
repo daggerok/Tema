@@ -1667,9 +1667,9 @@
       "Weight": "0.04",
       "Market Value": "423681.06",
       "Shares Held": "9713",
-      "Asset Category": "",
-      "Country": "",
-      "Sector": "",
+      "Asset Category": "Health Care",
+      "Country": "Bermuda",
+      "Sector": "Health Care",
       "Cash": "No"
     },
     {
@@ -2459,9 +2459,9 @@
       "Weight": "0.03",
       "Market Value": "271635.52",
       "Shares Held": "17368",
-      "Asset Category": "",
-      "Country": "",
-      "Sector": "",
+      "Asset Category": "Financials",
+      "Country": "United States",
+      "Sector": "Financials",
       "Cash": "No"
     },
     {

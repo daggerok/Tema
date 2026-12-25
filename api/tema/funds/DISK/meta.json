@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:43:32Z",
+  "generatedAt": "2026-12-25T19:22:46Z",
   "ticker": "DISK",
   "name": "DISK Memory ETF",
   "category": "Equity",
@@ -7,10 +7,10 @@
   "source": {
     "fundPage": "https://temaetfs.com/disk",
     "catalog": "https://temaetfs.com/funds",
-    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/DISK-holdings-12232026.csv",
+    "holdingsDownload": "https://temaetfs.com/hubfs/Website/Holdings/DISK-holdings-12242026.csv",
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/DISK",
     "nportFiling": null,
-    "holdingsSource": "Tema official daily holdings CSV (2026-12-23)",
+    "holdingsSource": "Tema official daily holdings CSV (2026-12-24)",
     "historySource": "Yahoo Finance public chart history (adjusted close used for total-return estimates)",
     "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
   },
@@ -31,23 +31,23 @@
     "net": 0.75
   },
   "nav": {
-    "display": "$22.29",
-    "value": 22.29,
-    "asOfDate": "Dec 23 2026"
+    "display": "$22.24",
+    "value": 22.24,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
-    "display": "$22.56",
-    "value": 22.56,
-    "asOfDate": "Dec 23 2026"
+    "display": "$22.19",
+    "value": 22.19,
+    "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
-    "display": "1.23%",
-    "value": 1.23
+    "display": "-0.22%",
+    "value": -0.22
   },
   "aum": {
-    "display": "$61,954,018",
-    "value": 61954018,
-    "asOfDate": "Dec 23 2026",
+    "display": "$61,827,212",
+    "value": 61827212,
+    "asOfDate": "Dec 24 2026",
     "source": "Tema official fund page"
   },
   "yields": {
@@ -120,8 +120,8 @@
     ],
     "pageSize": 250,
     "totalRows": 18,
-    "asOfDate": "2026-12-23",
-    "source": "Tema official daily holdings CSV (2026-12-23)"
+    "asOfDate": "2026-12-24",
+    "source": "Tema official daily holdings CSV (2026-12-24)"
   },
   "history": {
     "pages": [
