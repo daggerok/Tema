@@ -1,5 +1,6 @@
 #!/usr/bin/env bun
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 
 import { appendFile, mkdir, readFile, readdir, rename, unlink, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -7,7 +8,7 @@ import { dirname, join, resolve } from 'node:path';
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 /** Tema ETFs updater. Pure parsing helpers are exported for offline fixture tests. */
 
@@ -74,7 +75,7 @@ function attribute(tag: string, name: string): string | null {
 /** Find each fund once from the public `/funds` page's ticker-linked product cards. */
 export function parseTemaCatalog(html: string, baseUrl = 'https://temaetfs.com/funds'): TemaFund[] {
   const found = new Map<string, TemaFund>();
-  for (const match of html.matchAll(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi)) {
+  for (const match of Array.from(html.matchAll(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi))) {
     const tag = match[0].slice(0, match[0].indexOf('>') + 1);
     const href = attribute(tag, 'href');
     if (!href) continue;
@@ -96,13 +97,13 @@ export function parseTemaCatalog(html: string, baseUrl = 'https://temaetfs.com/f
       found.set(ticker, { ticker, name: label, fundPage: url.href.replace(/\/$/, '') });
     }
   }
-  return [...found.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(found.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 /** Resolve the current dated HubSpot CSV from a fund page, retaining its query string. */
 export function findTemaHoldingsCsvUrl(pageHtml: string, ticker: string, baseUrl: string): string {
   const expected = `${ticker.trim().toUpperCase()}-HOLDINGS-`;
-  for (const match of pageHtml.matchAll(/<a\b[^>]*>/gi)) {
+  for (const match of Array.from(pageHtml.matchAll(/<a\b[^>]*>/gi))) {
     const href = attribute(match[0], 'href');
     if (!href) continue;
     let url: URL;
@@ -206,7 +207,7 @@ function formatDateLabel(isoDate: string): string {
 export function parseTemaFundPage(html: string, requestedTicker: string, catalogName = ''): ParsedTemaFundPage {
   const fields = new Map<string, string>();
   const pairPattern = /<div\b[^>]*class=["'][^"']*\bcol-specification\b[^"']*["'][^>]*>([\s\S]*?)<\/div>\s*<div\b[^>]*class=["'][^"']*\bcol-details\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/gi;
-  for (const match of html.matchAll(pairPattern)) fields.set(htmlText(match[1]).toLowerCase(), htmlText(match[2]));
+  for (const match of Array.from(html.matchAll(pairPattern))) fields.set(htmlText(match[1]).toLowerCase(), htmlText(match[2]));
 
   const ticker = (fields.get('ticker') ?? '').toUpperCase();
   const expectedTicker = requestedTicker.trim().toUpperCase();
@@ -215,8 +216,8 @@ export function parseTemaFundPage(html: string, requestedTicker: string, catalog
 
   const priceFields = new Map<string, string>();
   const pricePattern = /<div\b[^>]*class=["'][^"']*\bprice-table__row\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/gi;
-  for (const row of html.matchAll(pricePattern)) {
-    const cells = [...row[1].matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)].map(cell => htmlText(cell[1]));
+  for (const row of Array.from(html.matchAll(pricePattern))) {
+    const cells = Array.from(row[1].matchAll(/<span\b[^>]*>([\s\S]*?)<\/span>/gi)).map(cell => htmlText(cell[1]));
     if (cells.length >= 2) priceFields.set(cells[0].toLowerCase(), cells[1]);
   }
   const asOfMatch = /<div\b[^>]*class=["'][^"']*\bas-of-date-container\b[^"']*["'][^>]*>([\s\S]*?)<\/div>/i.exec(html);
@@ -411,11 +412,11 @@ export function parseRanges(env: Record<string, string | undefined>, prefix: 'PE
 }
 
 function parseList(raw: string | undefined): string[] {
-  return raw ? [...new Set(raw.split(/[\s,;]+/).map(value => value.trim()).filter(Boolean))] : [];
+  return raw ? Array.from(new Set(raw.split(/[\s,;]+/).map(value => value.trim()).filter(Boolean))) : [];
 }
 
 function parseCategoryList(raw: string | undefined): string[] {
-  return raw ? [...new Set(raw.split(/[,;]+/).map(value => value.trim().toLowerCase()).filter(Boolean))] : [];
+  return raw ? Array.from(new Set(raw.split(/[,;]+/).map(value => value.trim().toLowerCase()).filter(Boolean))) : [];
 }
 
 function parseFlag(raw: string | undefined, fallback: boolean): boolean {
@@ -509,7 +510,7 @@ export const CONTROL_NAMES = [
   'EDGAR_FALLBACK', 'SKIP_YAHOO', 'SEC_UA', 'VERBOSE', 'USE_SYSTEM_CA',
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 const CONTROL_ALIASES: Record<string, string[]> = { MAX_FETCHES: ['TEMA_LIMIT'], CATEGORY: ['ASSET_CLASS'] };
 
 export function resolveControls(
@@ -682,11 +683,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -869,7 +870,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -1279,7 +1280,7 @@ export function retainCatalogEntries(current: TemaFund[], previousValue: unknown
     const name = fund.name === fund.ticker && oldName.length > fund.ticker.length ? oldName : fund.name;
     return { ...fund, name };
   });
-  for (const [ticker, previous] of previousByTicker) {
+  for (const [ticker, previous] of Array.from(previousByTicker)) {
     if (currentTickers.has(ticker)) continue;
     const name = typeof previous.name === 'string' && previous.name ? previous.name : ticker;
     const fundPage = typeof previous.fundPage === 'string' ? previous.fundPage : `https://temaetfs.com/${ticker.toLowerCase()}`;
@@ -2514,7 +2515,7 @@ export async function main(args: string[] = process.argv.slice(2)): Promise<void
   }
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   void main().catch(error => {
     console.error(`[ error     ] ${errorMessage(error)}`);
     process.exitCode = 1;
