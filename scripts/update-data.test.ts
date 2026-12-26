@@ -1,4 +1,6 @@
 /// <reference types="bun" />
+/// <reference lib="esnext" />
+import { pathToFileURL } from 'node:url';
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { existsSync, readFileSync } from 'node:fs';
 import { mkdtemp, readFile, readdir, rm, stat, utimes } from 'node:fs/promises';
@@ -21,7 +23,7 @@ import {
 // ---------------------------------------------------------------------------
 // Shared setup: clean environment, pinned TZ, restored fetch / exit code / console
 // ---------------------------------------------------------------------------
-const configFile = JSON.parse(readFileSync(new URL('./update-data.config.json', import.meta.url), 'utf8')) as Record<string, string>;
+const configFile = JSON.parse(readFileSync(new URL('./update-data.config.json', pathToFileURL(__filename).href), 'utf8')) as Record<string, string>;
 const realFetch = globalThis.fetch;
 const realExitCode = process.exitCode;
 const realLog = console.log;
@@ -578,7 +580,7 @@ describe('metrics 2', () => {
   test('month-name dates parse as UTC and date offsets clamp, in any machine time zone', () => {
     expect(shiftIsoDate('2024-02-29', -1, 0)).toBe('2023-02-28');
     expect(shiftIsoDate('2026-03-31', 0, -1)).toBe('2026-02-28');
-    const script = `import { normalizeTemaDate, isoFromDateLabel } from ${JSON.stringify(new URL('./update-data.ts', import.meta.url).href)};
+    const script = `import { normalizeTemaDate, isoFromDateLabel } from ${JSON.stringify(new URL('./update-data.ts', pathToFileURL(__filename).href).href)};
       console.log(JSON.stringify([normalizeTemaDate('Sep 30 2026'), normalizeTemaDate('September 29, 2026'), isoFromDateLabel('Jun 04 2026'), new Date().getTimezoneOffset()]));`;
     for (const zone of ['Pacific/Kiritimati', 'Pacific/Pago_Pago']) {
       const result = Bun.spawnSync([process.execPath, '-e', script], { env: { ...process.env, TZ: zone }, stdout: 'pipe', stderr: 'pipe' });
