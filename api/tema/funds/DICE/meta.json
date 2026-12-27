@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:22:46Z",
+  "generatedAt": "2026-12-27T07:08:07Z",
   "ticker": "DICE",
   "name": "DICE Trading & Prediction Markets ETF",
   "category": "Equity",
@@ -37,7 +37,7 @@
   },
   "marketPrice": {
     "display": "$20.18",
-    "value": 20.1818,
+    "value": 20.18,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {

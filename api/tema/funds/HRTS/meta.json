@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:22:50Z",
+  "generatedAt": "2026-12-27T07:08:10Z",
   "ticker": "HRTS",
   "name": "HRTS Heart & Health ETF",
   "category": "Equity",
@@ -37,7 +37,7 @@
   },
   "marketPrice": {
     "display": "$38.69",
-    "value": 38.6948,
+    "value": 38.69,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {

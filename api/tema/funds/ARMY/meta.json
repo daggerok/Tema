@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:22:44Z",
+  "generatedAt": "2026-12-27T07:08:05Z",
   "ticker": "ARMY",
   "name": "ARMY International Defense ETF",
   "category": "Equity",
@@ -37,7 +37,7 @@
   },
   "marketPrice": {
     "display": "$24.21",
-    "value": 24.2122,
+    "value": 24.21,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {

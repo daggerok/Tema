@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:22:49Z",
+  "generatedAt": "2026-12-27T07:08:09Z",
   "ticker": "HLTH",
   "name": "HLTH Healthcare AI ETF",
   "category": "Equity",
@@ -37,7 +37,7 @@
   },
   "marketPrice": {
     "display": "$27.91",
-    "value": 27.9111,
+    "value": 27.91,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {

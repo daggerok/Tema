@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:22:44Z",
+  "generatedAt": "2026-12-27T07:08:05Z",
   "ticker": "CANC",
   "name": "CANC Oncology ETF",
   "category": "Equity",
@@ -37,7 +37,7 @@
   },
   "marketPrice": {
     "display": "$40.64",
-    "value": 40.6406,
+    "value": 40.64,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {

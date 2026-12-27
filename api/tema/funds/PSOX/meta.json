@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:22:53Z",
+  "generatedAt": "2026-12-27T07:08:14Z",
   "ticker": "PSOX",
   "name": "PSOX MLCC & PowerSemi ETF",
   "category": "Equity",
@@ -37,7 +37,7 @@
   },
   "marketPrice": {
     "display": "$29.79",
-    "value": 29.7943,
+    "value": 29.79,
     "asOfDate": "Dec 24 2026"
   },
   "premiumDiscount": {
