@@ -7,7 +7,7 @@ import { mkdtemp, readFile, readdir, rm, stat, utimes } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
-  type FetchFunction, CLOSED_FUNDS, onValidExchange, takeOffExchange, CONTROL_NAMES, HOLDINGS_GUARD_RELAX, RETURNS_BASIS, closedFund, SEC_COMPANY_TICKERS_MF_URL, SOFT_DEADLINE_MS,
+  type FetchFunction, CLOSED_FUNDS, REMOVED_FUNDS, onValidExchange, takeOffExchange, CONTROL_NAMES, HOLDINGS_GUARD_RELAX, RETURNS_BASIS, closedFund, SEC_COMPANY_TICKERS_MF_URL, SOFT_DEADLINE_MS,
   createPacedHttpClient, createProviderHttpClients, createRequestGate, decodeTemaCsv, deriveTemaMetrics,
   filterFundFromIndex, findTemaHoldingsCsvUrl, holdingsWeightCount, indexFundFromMeta, installSystemCa,
   isCertError, isRetryableHttpStatus, isoFromDateLabel, minimalIndexFund, normalizeTemaDate, nportIsFresh, nportTickers,
@@ -727,7 +727,18 @@ describe('pipeline 2', () => {
         await runUpdater(feedConfig(directory), { issuer, yahoo, sec });
         expect(await treeSnapshot(directory)).toBe(closed);
         expect(await touchedFiles(directory)).toEqual([]);
+        // on the REMOVED_FUNDS list: a run with TICKERS keeps it, a full run drops its row and files, and the next one does not bring it back
+        REMOVED_FUNDS.push('BBB');
+        const tickers = async () => (await readIndex(directory)).funds.map((item: { ticker: string }) => item.ticker);
+        await runUpdater(feedConfig(directory, { TICKERS: 'AAA' }), healthy(['AAA', 'BBB', 'CCC']));
+        expect(await tickers()).toEqual(['AAA', 'BBB', 'CCC']);
+        for (let i = 0; i < 2; i++) {
+          await runUpdater(feedConfig(directory), healthy(['AAA', 'BBB', 'CCC']));
+          expect(await tickers()).toEqual(['AAA', 'CCC']);
+          expect(existsSync(join(directory, 'funds', 'BBB'))).toBe(false);
+        }
       } finally {
+        if (REMOVED_FUNDS.includes('BBB')) REMOVED_FUNDS.splice(REMOVED_FUNDS.indexOf('BBB'), 1);
         CLOSED_FUNDS.splice(CLOSED_FUNDS.indexOf(entry), 1);
       }
     });
