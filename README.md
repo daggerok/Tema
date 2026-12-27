@@ -275,6 +275,8 @@ The app reads the static feed `./api/tema`, built from: official Tema fund pages
 <a id="metrics"></a>
 ### Metrics and caveats
 
+Only funds listed on Cboe, Nasdaq, NYSE or NYSE Arca are published. A full run drops a fund whose `exchange` is another venue (ICOM and THRU are on TXSE) with all its files; more than 3 funds or 5% of the feed at once is taken for a broken source and nothing is dropped
+
 Return and CAGR values are Yahoo adjusted-close total-return proxies, **not official NAV total returns**. Dividend yield is derived from available Yahoo distribution history; unavailable or insufficient observations remain unknown rather than being asserted as zero. SEC-yield values are currently unavailable in the generated feed, so an active `SEC_YIELD` bound will not match funds without a value.
 
 The published PRVT snapshot has no usable Tema ticker/details/CSV route: its holdings use SEC filing `0001193125-26-323013` (report date 2026-05-31), and its available Yahoo history ends 2026-09-02. Check each row's `asOfDate` and source fields in `api/tema/funds/<TICKER>/meta.json`; do not treat an older observation as a current quote.
