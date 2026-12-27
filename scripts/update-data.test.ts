@@ -7,7 +7,7 @@ import { mkdtemp, readFile, readdir, rm, stat, utimes } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
-  type FetchFunction, CLOSED_FUNDS, CONTROL_NAMES, HOLDINGS_GUARD_RELAX, RETURNS_BASIS, closedFund, SEC_COMPANY_TICKERS_MF_URL, SOFT_DEADLINE_MS,
+  type FetchFunction, CLOSED_FUNDS, onValidExchange, takeOffExchange, CONTROL_NAMES, HOLDINGS_GUARD_RELAX, RETURNS_BASIS, closedFund, SEC_COMPANY_TICKERS_MF_URL, SOFT_DEADLINE_MS,
   createPacedHttpClient, createProviderHttpClients, createRequestGate, decodeTemaCsv, deriveTemaMetrics,
   filterFundFromIndex, findTemaHoldingsCsvUrl, holdingsWeightCount, indexFundFromMeta, installSystemCa,
   isCertError, isRetryableHttpStatus, isoFromDateLabel, minimalIndexFund, normalizeTemaDate, nportIsFresh, nportTickers,
@@ -1068,6 +1068,31 @@ describe('pipeline 5', () => {
 });
 
 // ===========================================================================
+describe('pipeline 6', () => {
+  test('a fund listed off the valid exchanges leaves the feed with every file in a run without TICKERS, a TICKERS run keeps it, it does not come back', async () => {
+    expect(['NYSE Arca', 'NASDAQ - XNAS', 'Cboe BZX', 'NGM', 'PCX', 'BTS'].map(onValidExchange)).toEqual([true, true, true, true, true, true]);
+    expect(['TXSE', 'TEX', 'OTC Markets OTCQB', 'NYSE Texas', 'LSE', '', '—', null].map(onValidExchange)).toEqual([false, false, false, false, false, null, null, null]);
+    const many = Array.from({ length: 5 }, (_, i) => ({ ticker: `F${i}`, exchange: 'TXSE' }));
+    expect(takeOffExchange(many.slice(), many, { full: true })).toEqual([]); // most of the feed at once: a broken source
+    const blank = [{ ticker: 'AAA', exchange: '' }, { ticker: 'NEW', exchange: '' }];
+    expect([takeOffExchange(blank, [], { full: false, known: ['NEW'] }), blank.map((row) => row.ticker)]).toEqual([['NEW'], ['AAA']]);
+    await withFeed(async (directory) => {
+      await runUpdater(feedConfig(directory), healthy(['AAA', 'BBB', 'CCC']));
+      const rows = async () => (await readIndex(directory)).funds;
+      const tickers = async () => (await rows()).map((row: { ticker: string }) => row.ticker);
+      await writeJsonIfChanged(join(directory, 'tradingview.json'), { version: 1, tickers: { AAA: '2026-01-01T00:00:00.000Z', BBB: '2026-01-01T00:00:00.000Z' } });
+      const index = await readIndex(directory);
+      index.funds[1].exchange = 'TXSE';
+      await writeJsonIfChanged(join(directory, 'index.json'), index);
+      await runUpdater(feedConfig(directory, { TICKERS: 'AAA' }), healthy(['AAA', 'BBB', 'CCC']));
+      expect(await tickers()).toEqual(['AAA', 'BBB', 'CCC']);
+      await runUpdater(feedConfig(directory, { MAX_FETCHES: '1' }), healthy(['AAA', 'BBB', 'CCC'])); // reads AAA only
+      expect(await tickers()).toEqual(['AAA', 'CCC']);
+      expect(await treeSnapshot(directory)).not.toContain('BBB');
+    });
+  }, 30_000);
+});
+
 describe('network', () => {
   const client = (fetchImpl: FetchFunction, extra: Record<string, unknown> = {}) =>
     createPacedHttpClient({ gate: { pace: async () => undefined }, retries: 1, userAgent: 'test', sleep: async () => undefined, fetchImpl, ...extra });

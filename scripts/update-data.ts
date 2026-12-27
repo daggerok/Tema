@@ -46,6 +46,12 @@ export const CLOSED_FUNDS: ClosedFund[] = [
   { ticker: 'PRVT', closed: '2026-09-02', source: 'https://www.sec.gov/Archives/edgar/data/1944285/000182912626008372/temaetftrust_497.htm' },
 ];
 
+/**
+ * Funds listed first on TXSE ("TXSE" on the fund page; listing exchange code F of the Nasdaq Trader file of 2026-12-24, TXSE at Yahoo): not one of the valid
+ * exchanges, never published. The row's own exchange decides, this list only while no source names one. Delete a fund that moves to a valid exchange
+ */
+export const OFF_EXCHANGE_FUNDS: string[] = ['ICOM', 'THRU'];
+
 function decodeHtmlEntities(value: string): string {
   return value
     .replace(/&amp;/gi, '&')
@@ -2431,6 +2437,7 @@ export async function runUpdater(
     const fund = { ticker, name: String(recordOf(meta).name || ticker), fundPage: `https://temaetfs.com/${ticker.toLowerCase()}` };
     indexFunds.push(candidateIndexRow(fund, recordOf(meta), previousByTicker.get(ticker)));
   }
+  const offExchange = takeOffExchange(indexFunds, previousFundValues.map(recordOf), { full: !config.tickers.length, known: OFF_EXCHANGE_FUNDS }); // valid-exchange block: only Cboe, Nasdaq, NYSE and NYSE Arca
   indexFunds.sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)));
   const generatedAt = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
   // the 52-week range of every row from its published history pages (shared range-52w block); the swing metrics from
@@ -2458,6 +2465,7 @@ export async function runUpdater(
   await writeJsonIfChanged(indexPath, index);
   await writePriceRanges(config.outputDir, finalFunds, { rows: config.skipYahoo ? {} : rangeRows.seen, onError: (ticker, error) => outputNote(`[ ranges    ] ${ticker}: ${errorMessage(error)}; published price ranges kept`) });
   await writeCandles(config.outputDir, finalFunds, { rows: config.skipYahoo ? {} : candleRows.seen, onError: (ticker, error) => outputNote(`[ candles   ] ${ticker}: ${errorMessage(error)}; published candles kept`) });
+  await removeFundFiles(config.outputDir, offExchange);
   await reportStaleNav(finalFunds); // stale-nav block: a brand whose newest NAV date stands still is a warning in the run
   // Q28: a fund is announced on its first successful publish (a catalog-only row is not published), new catalog-only rows as pending
   const newFunds = newFundsLines(newFundsReport(previousFundValues.map(recordOf), finalFunds));
@@ -6008,3 +6016,63 @@ export async function reportStaleNav(rows: ReadonlyArray<StaleNavRow>, now?: Dat
   }
 }
 // </stale-nav>
+
+// <valid-exchange> shared block of .claude/tools/etfs/etf-std/valid-exchange.block.ts, applied by apply-block.ts: never edit it in one repo
+/** An index row as far as this block reads it. */
+export type ExchangeRow = { ticker?: unknown; exchange?: unknown };
+
+/**
+ * True for the only valid exchanges (Cboe, Nasdaq, NYSE, NYSE Arca and American, by name, Yahoo code or MIC), false for any
+ * other named venue (TXSE, OTC, foreign), null when the row names none.
+ */
+export function onValidExchange(exchange: unknown): boolean | null {
+  const name = String(exchange ?? '').trim();
+  if (!/[a-z]/i.test(name) || /^(n\/a|null|undefined|unknown)$/i.test(name)) return null;
+  if (/texas|chicago|otc|over.the.counter/i.test(name)) return false;
+  return /^(nasdaq|nyse|new york stock exchange|national association of securities dealers|cboe|bats)/i.test(name)
+    || /^(NGM|NMS|NCM|NYQ|PCX|ASE|BTS|XNAS|XNGS|XNMS|XNCM|XNYS|ARCX|XASE)$/i.test(name);
+}
+
+/**
+ * Takes the funds off the valid exchanges out of `rows` (in place) and returns their tickers. `known`: funds proven to be
+ * listed elsewhere, used only while the row names no exchange (a failed source must not bring them back). A published fund
+ * leaves only in a `full` run, and only while at most 3 funds or 5% of the feed go at once: more is a broken source, then
+ * the published rows stay. A fund that is not published yet is never added.
+ */
+export function takeOffExchange(rows: ExchangeRow[], previous: ReadonlyArray<ExchangeRow>, options: { full: boolean; known?: ReadonlyArray<string> }): string[] {
+  const published = previous.map((row) => String(row.ticker));
+  const venue = (row: ExchangeRow): string | null => {
+    const valid = onValidExchange(row.exchange);
+    if (valid === false) return String(row.exchange);
+    return valid === null && (options.known ?? []).indexOf(String(row.ticker)) >= 0 ? 'known' : null;
+  };
+  const off = rows.filter((row) => venue(row) !== null);
+  const leaving = off.filter((row) => published.indexOf(String(row.ticker)) >= 0);
+  const broken = leaving.length > Math.max(3, Math.floor(published.length * 0.05));
+  if (options.full && broken) console.warn(`[ exchange  ] WARNING ${leaving.length} of ${published.length} published funds look off the valid exchanges: a broken source, none is dropped`);
+  const out = options.full && !broken ? off : off.filter((row) => leaving.indexOf(row) < 0);
+  if (out.length) console.log(`[ exchange  ] off the valid exchanges, not published: ${out.map((row) => `${row.ticker} (${venue(row)})`).join(', ')}`);
+  for (const row of out) rows.splice(rows.indexOf(row), 1);
+  return out.map((row) => String(row.ticker));
+}
+
+/** Removes funds/<T>/ and the tradingview.json stamp of funds that left the feed; ranges.json and candles.json follow the index rows. */
+export async function removeFundFiles(feedRoot: URL | string, tickers: ReadonlyArray<string>): Promise<void> {
+  if (!tickers.length) return;
+  const fs = await import('node:fs/promises');
+  const { pathToFileURL } = await import('node:url');
+  const root = feedRoot instanceof URL ? new URL(feedRoot.href.replace(/\/?$/, '/')) : new URL(pathToFileURL(String(feedRoot).replace(/\/?$/, '/')).href);
+  for (const ticker of tickers) if (/^[A-Z0-9][A-Z0-9.-]*$/.test(ticker)) await fs.rm(new URL(`funds/${ticker}/`, root), { recursive: true, force: true });
+  const file = new URL('tradingview.json', root);
+  const text = await fs.readFile(file, 'utf8').catch(() => null);
+  if (text === null) return;
+  let stamps: { tickers?: Record<string, unknown> };
+  try { stamps = JSON.parse(text); } catch { return; }
+  const listed = tickers.filter((ticker) => stamps?.tickers?.[ticker] !== undefined);
+  if (!listed.length || !stamps.tickers) return;
+  for (const ticker of listed) delete stamps.tickers[ticker];
+  const temp = new URL(`tradingview.json.${process.pid}.tmp`, root);
+  await fs.writeFile(temp, `${JSON.stringify(stamps, null, 2)}\n`, 'utf8');
+  await fs.rename(temp, file);
+}
+// </valid-exchange>
