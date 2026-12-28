@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:08:09Z",
+  "generatedAt": "2026-12-28T23:26:21Z",
   "ticker": "DSPY",
   "name": "DSPY S&P 500 Historical Weight ETF Strategy",
   "category": "Equity",
@@ -155,8 +155,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 436,
-    "asOfDate": "2026-12-24",
+    "totalRows": 437,
+    "asOfDate": "2026-12-28",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
