@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-12-29T20:52:21Z",
+  "ticker": "ABOUT",
+  "name": "Tema International Defense ETF",
+  "category": "Equity",
+  "categoryPath": "Thematic Equity",
+  "source": {
+    "fundPage": "https://temaetfs.com/about",
+    "catalog": "https://temaetfs.com/funds",
+    "holdingsDownload": null,
+    "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/ABOUT",
+    "nportFiling": "https://www.sec.gov/Archives/edgar/data/1944285/000119312526441396/primary_doc.xml",
+    "holdingsSource": "SEC EDGAR N-PORT-P fallback (0001193125-26-441396; report 2026-08-31)",
+    "historySource": "",
+    "provider": "Tema ETFs official fund pages and holdings CSVs + SEC EDGAR Form N-PORT-P (Tema ETF Trust, CIK 0001944285; holdings fallback only) + Yahoo Finance public chart API"
+  },
+  "identifiers": {
+    "cusip": null,
+    "isin": null,
+    "indexTicker": null
+  },
+  "inception": {
+    "fundInceptionDate": null,
+    "shareClassInceptionDate": null,
+    "exchange": null
+  },
+  "expenseRatio": {
+    "display": "—",
+    "value": null,
+    "gross": null,
+    "net": null
+  },
+  "nav": {
+    "display": "—",
+    "value": null,
+    "asOfDate": "Aug 31 2026"
+  },
+  "marketPrice": {
+    "display": "—",
+    "value": null,
+    "asOfDate": "Aug 31 2026"
+  },
+  "premiumDiscount": {
+    "display": "—",
+    "value": null
+  },
+  "aum": {
+    "display": "$7.35 M",
+    "value": 7347119.3,
+    "asOfDate": "Aug 31 2026",
+    "source": "SEC EDGAR N-PORT-P filing"
+  },
+  "yields": {
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "dividendYieldBasis": null,
+    "dividendYieldKind": null,
+    "distributionRate": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "secYieldKind": null,
+    "unsubsidizedSecYield": null
+  },
+  "returns": {
+    "derivedFrom": "Yahoo Finance adjusted-close total-return proxy; not official NAV total returns",
+    "returnsBasis": "derived from Yahoo Finance adjusted close at the last completed month-end (total-return proxy estimate, not official Tema NAV total returns)",
+    "performanceAsOf": null,
+    "monthEnd": {
+      "asOfDate": "",
+      "mo1": null,
+      "qtd": null,
+      "ytd": null,
+      "yr1": null,
+      "yr3": null,
+      "yr5": null,
+      "yr10": null,
+      "sinceInception": null,
+      "mo1Text": "—",
+      "qtdText": "—",
+      "ytdText": "—",
+      "yr1Text": "—",
+      "yr3Text": "—",
+      "yr5Text": "—",
+      "yr10Text": "—",
+      "sinceInceptionText": "—"
+    },
+    "quarterEnd": {
+      "asOfDate": "",
+      "mo1": null,
+      "qtd": null,
+      "ytd": null,
+      "yr1": null,
+      "yr3": null,
+      "yr5": null,
+      "yr10": null,
+      "sinceInception": null,
+      "mo1Text": "—",
+      "qtdText": "—",
+      "ytdText": "—",
+      "yr1Text": "—",
+      "yr3Text": "—",
+      "yr5Text": "—",
+      "yr10Text": "—",
+      "sinceInceptionText": "—"
+    }
+  },
+  "distributions": {
+    "frequency": "Unknown",
+    "paymentsPerYear": null,
+    "frequencyCode": null,
+    "headers": [
+      "Ex-Date",
+      "Amount"
+    ],
+    "rows": []
+  },
+  "holdings": {
+    "pages": [
+      "holdings/001.json"
+    ],
+    "pageSize": 250,
+    "totalRows": 34,
+    "asOfDate": "2026-08-31",
+    "source": "SEC EDGAR N-PORT-P fallback (0001193125-26-441396; report 2026-08-31)"
+  },
+  "history": {
+    "pages": [],
+    "pageSize": 0,
+    "totalRows": 0,
+    "asOfDate": "",
+    "source": ""
+  }
+}
