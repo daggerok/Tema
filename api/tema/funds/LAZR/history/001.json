@@ -2,7 +2,7 @@
   "ticker": "LAZR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 126,
+  "totalRows": 125,
   "headers": [
     "Date",
     "NAV",
@@ -758,12 +758,6 @@
       "Date": "Dec 24 2026",
       "NAV": "",
       "Market Price": "31.33",
-      "Premium/Discount": ""
-    },
-    {
-      "Date": "Dec 28 2026",
-      "NAV": "",
-      "Market Price": "30.99",
       "Premium/Discount": ""
     }
   ]

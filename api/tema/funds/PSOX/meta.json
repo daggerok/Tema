@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:26:27Z",
+  "generatedAt": "2026-12-29T01:10:02Z",
   "ticker": "PSOX",
   "name": "PSOX MLCC & PowerSemi ETF",
   "category": "Equity",
@@ -128,8 +128,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 93,
-    "asOfDate": "2026-12-28",
+    "totalRows": 92,
+    "asOfDate": "2026-12-24",
     "source": "Yahoo Finance public chart history (adjusted close used for total-return estimates)"
   }
 }
