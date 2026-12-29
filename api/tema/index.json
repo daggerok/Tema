@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T20:52:48Z",
-  "catalogReadAt": "2026-12-29T20:52:48Z",
+  "generatedAt": "2026-12-29T21:49:35Z",
+  "catalogReadAt": "2026-12-29T21:49:35Z",
   "source": {
     "catalog": "https://temaetfs.com/funds",
     "holdings": "Tema ETFs official fund pages and daily HubSpot CSVs",
@@ -15,7 +15,7 @@
   "funds": [
     {
       "ticker": "ABOUT",
-      "name": "Tema International Defense ETF",
+      "name": "About Us",
       "category": "Equity",
       "fundPage": "https://temaetfs.com/about",
       "dataFile": "./funds/ABOUT/meta.json",
